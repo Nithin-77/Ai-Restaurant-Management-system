@@ -37,10 +37,32 @@ if not DATABASE_URL:
         f"mysql+pymysql://{db_user}:{db_password}@{db_host}/{db_name}"
     )
 
+# Optional SSL configuration for remote MySQL connections (cloud
+# providers such as Aiven, AWS RDS, Azure Database for MySQL often
+# require TLS). Controlled entirely by environment variables so local
+# development is unaffected when they are not set.
+#
+# DB_SSL_MODE: disabled | preferred | required | verify-ca | verify-full
+# DB_SSL_CA:   path to a CA certificate PEM file (used with verify-ca /
+#              verify-full)
+_db_ssl_mode = os.getenv("DB_SSL_MODE", "disabled").strip().lower()
+_db_ssl_ca = os.getenv("DB_SSL_CA", "").strip()
+
+connect_args = {}
+
+if _db_ssl_mode != "disabled":
+    ssl_context = {}
+    if _db_ssl_mode in ("verify-ca", "verify-full") and _db_ssl_ca:
+        ssl_context["ca"] = _db_ssl_ca
+    if _db_ssl_mode == "verify-full":
+        ssl_context["check_hostname"] = True
+    connect_args["ssl"] = ssl_context if ssl_context else {"ssl_disabled": False}
+
 engine = create_engine(
     DATABASE_URL,
     pool_pre_ping=True,
     pool_recycle=300,
+    connect_args=connect_args,
 )
 
 SessionLocal = sessionmaker(

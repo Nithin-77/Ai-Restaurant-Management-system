@@ -3690,8 +3690,26 @@ textarea:focus {
 /* Digital Menu Grid */
 .digital-menu-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  grid-template-columns: repeat(4, 1fr);
   gap: 20px;
+}
+
+@media (max-width: 1024px) {
+  .digital-menu-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .digital-menu-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .digital-menu-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .menu-card {
@@ -3703,6 +3721,7 @@ textarea:focus {
   transition: transform 0.2s, box-shadow 0.2s;
   display: flex;
   flex-direction: column;
+  height: 100%;
 }
 
 .menu-card:hover {
@@ -3712,14 +3731,19 @@ textarea:focus {
 
 .card-image-wrap {
   position: relative;
-  height: 160px;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
   background: #f1f5f9;
+  border-radius: 12px 12px 0 0;
 }
 
 .menu-card-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
 .diet-badge {
@@ -3755,23 +3779,32 @@ textarea:focus {
 }
 
 .menu-card-content {
-  padding: 16px;
+  padding: 12px;
   display: flex;
   flex-direction: column;
   flex: 1;
+  gap: 4px;
 }
 
 .card-header-row {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  margin-bottom: 4px;
+  margin-bottom: 2px;
+  gap: 8px;
 }
 
 .card-header-row h3 {
-  font-size: 16px;
+  font-size: 15px;
   margin: 0;
   color: #0f172a;
+  font-weight: 600;
+  line-height: 1.3;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .dish-price {
@@ -3788,6 +3821,10 @@ textarea:focus {
 
 .card-actions {
   margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
 }
 
 .add-btn {
@@ -4844,21 +4881,22 @@ textarea:focus {
 .dish-meta-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin: 6px 0 2px;
-  font-size: 12px;
+  gap: 8px;
+  margin: 2px 0;
+  font-size: 11px;
   color: #64748b;
 }
 
 .dish-description {
-  margin: 6px 0 0;
+  margin: 4px 0 0;
   font-size: 12px;
-  line-height: 1.5;
+  line-height: 1.4;
   color: #64748b;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .fav-btn {

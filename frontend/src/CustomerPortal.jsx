@@ -1112,7 +1112,6 @@ const CATEGORY_ORDER = ["Veg", "Non-Veg", "Desserts", "Cool Drinks"];
   ...CATEGORY_ORDER.filter((cat) => menu.some((m) => m.category === cat)),
   ];
 
-  const featuredDishes = menu.filter((item) =>item.is_featured);
 
   const categoryRank = (cat) => CATEGORY_ORDER.indexOf(cat);
 
@@ -1873,31 +1872,6 @@ const CATEGORY_ORDER = ["Veg", "Non-Veg", "Desserts", "Cool Drinks"];
  </div>
  );
  })}
- </div>
- </section>
- )}
-
- {/* Chef's Featured Picks */}
- {featuredDishes.length > 0 && selectedCategory === "All" && !searchQuery && (
- <section className="featured-strip">
- <h3 className="featured-strip-title">Chef's Featured Picks</h3>
-
- <div className="featured-strip-grid">
- {featuredDishes.map((item) => (
- <button
- type="button"
- className="featured-chip"
- key={item.id}
- onClick={() =>setPreviewItem(item)}
- >
- <img
- src={getDishImage(item)}
- alt={item.name}
- loading="lazy"
- />
- <span>{item.name}</span>
- </button>
- ))}
  </div>
  </section>
  )}

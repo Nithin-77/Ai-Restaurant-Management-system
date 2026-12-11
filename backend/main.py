@@ -4,6 +4,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+import time
+from collections import defaultdict
 from fastapi import FastAPI, Request, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
@@ -88,6 +90,14 @@ app.mount(
     name="static",
 )
 
+# Pre-installed menu food photographs served from frontend public dir.
+FRONTEND_PUBLIC_DIR = Path(__file__).resolve().parent.parent / "frontend" / "public"
+app.mount(
+    "/images",
+    StaticFiles(directory=str(FRONTEND_PUBLIC_DIR / "images")),
+    name="menu-images",
+)
+
 ALLOWED_ORIGINS = [
     origin.strip()
     for origin in os.getenv(
@@ -126,9 +136,62 @@ async def root():
 async def health_check():
     return {"status": "healthy"}
 
+# Rate limiting for authentication endpoints (no external dependency).
+# Tracks timestamps per client IP + endpoint; allows 5 attempts per 60s.
+_RATE_LIMIT_WINDOW = 60
+_RATE_LIMIT_MAX = 5
+_rate_limit_records = defaultdict(list)
+
+
+def _is_rate_limited(path: str, client_host: str) -> bool:
+    now = time.time()
+    key = (client_host, path)
+    # Prune timestamps outside the window.
+    _rate_limit_records[key] = [
+        ts for ts in _rate_limit_records[key] if now - ts < _RATE_LIMIT_WINDOW
+    ]
+    if len(_rate_limit_records[key]) >= _RATE_LIMIT_MAX:
+        return True
+    _rate_limit_records[key].append(now)
+    return False
+
+
 @app.middleware("http")
-async def auth_middleware(request: Request, call_next):
+async def security_headers_and_rate_limit(request: Request, call_next):
+    path = request.url.path
+    client_host = request.client.host if request.client else "unknown"
+
+    # Rate limit login/register (auth router is mounted without /api prefix).
+    if path in ("/auth/login", "/auth/register") and request.method == "POST":
+        if _is_rate_limited(path, client_host):
+            return JSONResponse(
+                status_code=429,
+                content={"detail": "Too many attempts. Try again later."},
+            )
+
     response = await call_next(request)
+
+    # Security headers.
+    response.headers["X-Frame-Options"] = "DENY"
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["Referrer-Policy"] = "no-referrer"
+
+    is_production = (
+        os.getenv("ENVIRONMENT", "development").strip().lower() == "production"
+    )
+
+    if is_production:
+        response.headers[
+            "Strict-Transport-Security"
+        ] = "max-age=31536000; includeSubDomains"
+
+    response.headers["Content-Security-Policy"] = (
+        "default-src 'self'; "
+        "img-src 'self' data: https:; "
+        "style-src 'self' 'unsafe-inline'; "
+        "script-src 'self'"
+    )
+
     return response
 
 @app.exception_handler(HTTPException)

@@ -306,7 +306,26 @@ const ADMIN_PAGES = {
 function App() {
   const [user, setUser] = useState(() => {
     const savedUser = localStorage.getItem("restaurant_user");
-    return savedUser ? JSON.parse(savedUser) : null;
+    if (!savedUser) return null;
+    try {
+      const parsed = JSON.parse(savedUser);
+      // Only accept a plain object with the fields the app expects.
+      // A stored "undefined", "null", number, or malformed string would
+      // otherwise crash the whole render tree.
+      if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+        return parsed;
+      }
+      console.warn(
+        "Stored user data is not a valid object; clearing it:",
+        savedUser
+      );
+      localStorage.removeItem("restaurant_user");
+      return null;
+    } catch (error) {
+      console.warn("Failed to parse stored user data:", error, savedUser);
+      localStorage.removeItem("restaurant_user");
+      return null;
+    }
   });
 
   const [currentPage, setCurrentPage] = useState("dashboard");

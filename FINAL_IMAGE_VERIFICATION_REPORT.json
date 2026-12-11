@@ -1,0 +1,115 @@
+{
+  "summary": {
+    "total_expected": 80,
+    "total_found": 80,
+    "total_unique": 80,
+    "total_missing": 0,
+    "total_duplicates": 0,
+    "all_exist": true,
+    "all_unique": true,
+    "categories": {
+      "veg": 20,
+      "non_veg": 20,
+      "desserts": 20,
+      "drinks": 20
+    }
+  },
+  "veg": [
+    {
+      "item": "Paneer Fried Rice",
+      "category": "Veg",
+      "filename": "paneer-fried-rice.webp",
+      "path": "C:\\Users\\BUDDY\\Downloads\\Ai-Restaurant-Management-system-main (1) zip file\\Ai-Restaurant-Management-system-main\\frontend\\public\\images\\menu\\veg\\paneer-fried-rice.webp",
+      "exists": true,
+      "size_bytes": 170670,
+      "sha256": "1eb1cee60d59cb585432e1503573c6d470df76e5600508f55fe99a06b3a7c766"
+    }
+  ],
+  "non_vegetarian": [
+    {
+      "item": "Grilled Chicken",
+      "category": "Non-Veg",
+      "filename": "grilled-chicken.webp",
+      "path": "C:\\Users\\BUDDY\\Downloads\\Ai-Restaurant-Management-system-main (1) zip file\\Ai-Restaurant-Management-system-main\\frontend\\public\\images\\menu\\non-veg\\grilled-chicken.webp",
+      "exists": true,
+      "size_bytes": 139986,
+      "sha256": "eca54300044b0af64ef3e38574d15bad0d726dca9cd7fcdf8f1e825f2e4ca744"
+    }
+  ],
+  "desserts": [
+    {
+      "item": "Kulfi",
+      "category": "Desserts",
+      "filename": "kulfi.webp",
+      "path": "C:\\Users\\BUDDY\\Downloads\\Ai-Restaurant-Management-system-main (1) zip file\\Ai-Restaurant-Management-system-main\\frontend\\public\\images\\menu\\desserts\\kulfi.webp",
+      "exists": true,
+      "size_bytes": 55310,
+      "sha256": "003934d20a92c2ec55ca47667bd29e588f3030ecb481f38c939fe1868a45935a"
+    }
+  ],
+  "drinks": [
+    {
+      "item": "Mango Lassi",
+      "category": "Cool Drinks",
+      "filename": "mango-lassi.webp",
+      "path": "C:\\Users\\BUDDY\\Downloads\\Ai-Restaurant-Management-system-main (1) zip file\\Ai-Restaurant-Management-system-main\\frontend\\public\\images\\menu\\drinks\\mango-lassi.webp",
+      "exists": true,
+      "size_bytes": 98442,
+      "sha256": "fa2a2e53bcfb206c0500a064b4be01da8821d15d3bbd09b416d903e86ddb0d43"
+    }
+  ],
+  "issues": [],
+  "database": {
+    "total_items": 80,
+    "mismatches": [
+      "MISMATCH: Shahi Paneer -> DB: None, Expected: /images/menu/veg/shahi-paneer.webp",
+      "MISMATCH: Veg Biryani -> DB: None, Expected: /images/menu/veg/veg-biryani.webp",
+      "MISMATCH: Veg Fried Rice -> DB: None, Expected: /images/menu/veg/veg-fried-rice.webp",
+      "MISMATCH: Paneer Tikka -> DB: None, Expected: /images/menu/veg/paneer-tikka.webp",
+      "MISMATCH: Veg Noodles -> DB: None, Expected: /images/menu/veg/veg-noodles.webp",
+      "MISMATCH: Chole Bhature -> DB: None, Expected: /images/menu/veg/chole-bhature.webp",
+      "MISMATCH: Masala Dosa -> DB: None, Expected: /images/menu/veg/masala-dosa.webp",
+      "MISMATCH: Idli Sambar -> DB: None, Expected: /images/menu/veg/idli-sambar.webp",
+      "MISMATCH: Aloo Paratha -> DB: None, Expected: /images/menu/veg/aloo-paratha.webp",
+      "MISMATCH: Veg Pizza -> DB: None, Expected: /images/menu/veg/veg-pizza.webp",
+      "MISMATCH: Veg Burger -> DB: None, Expected: /images/menu/veg/veg-burger.webp",
+      "MISMATCH: Paneer Fried Rice -> DB: None, Expected: /images/menu/veg/paneer-fried-rice.webp",
+      "MISMATCH: Chicken Biryani -> DB: None, Expected: /images/menu/non-veg/chicken-biryani.webp",
+      "MISMATCH: Butter Chicken -> DB: None, Expected: /images/menu/non-veg/butter-chicken.webp",
+      "MISMATCH: Chicken Tikka -> DB: None, Expected: /images/menu/non-veg/chicken-tikka.webp",
+      "MISMATCH: Chicken Fried Rice -> DB: None, Expected: /images/menu/non-veg/chicken-fried-rice.webp",
+      "MISMATCH: Chicken Curry -> DB: None, Expected: /images/menu/non-veg/chicken-curry.webp",
+      "MISMATCH: Mutton Curry -> DB: None, Expected: /images/menu/non-veg/mutton-curry.webp",
+      "MISMATCH: Fish Fry -> DB: None, Expected: /images/menu/non-veg/fish-fry.webp",
+      "MISMATCH: Chicken Shawarma -> DB: None, Expected: /images/menu/non-veg/chicken-shawarma.webp",
+      "MISMATCH: Chicken Burger -> DB: None, Expected: /images/menu/non-veg/chicken-burger.webp",
+      "MISMATCH: Egg Fried Rice -> DB: None, Expected: /images/menu/non-veg/egg-fried-rice.webp",
+      "MISMATCH: Chicken Noodles -> DB: None, Expected: /images/menu/non-veg/chicken-noodles.webp",
+      "MISMATCH: Pepper Chicken -> DB: None, Expected: /images/menu/non-veg/pepper-chicken.webp",
+      "MISMATCH: Grilled Chicken -> DB: None, Expected: /images/menu/non-veg/grilled-chicken.webp",
+      "MISMATCH: Chocolate Cake -> DB: None, Expected: /images/menu/desserts/chocolate-cake.webp",
+      "MISMATCH: Black Forest Cake -> DB: None, Expected: /images/menu/desserts/black-forest-cake.webp",
+      "MISMATCH: Red Velvet Cake -> DB: None, Expected: /images/menu/desserts/red-velvet-cake.webp",
+      "MISMATCH: Ice Cream Sundae -> DB: None, Expected: /images/menu/desserts/ice-cream-sundae.webp",
+      "MISMATCH: Vanilla Ice Cream -> DB: None, Expected: /images/menu/desserts/vanilla-ice-cream.webp",
+      "MISMATCH: Chocolate Ice Cream -> DB: None, Expected: /images/menu/desserts/chocolate-ice-cream.webp",
+      "MISMATCH: Mango Cheesecake -> DB: None, Expected: /images/menu/desserts/mango-cheesecake.webp",
+      "MISMATCH: Strawberry Cheesecake -> DB: None, Expected: /images/menu/desserts/strawberry-cheesecake.webp",
+      "MISMATCH: Fruit Salad -> DB: None, Expected: /images/menu/desserts/fruit-salad.webp",
+      "MISMATCH: Falooda -> DB: None, Expected: /images/menu/desserts/falooda.webp",
+      "MISMATCH: Caramel Pudding -> DB: None, Expected: /images/menu/desserts/caramel-pudding.webp",
+      "MISMATCH: Tiramisu -> DB: None, Expected: /images/menu/desserts/tiramisu.webp",
+      "MISMATCH: Donut -> DB: None, Expected: /images/menu/desserts/donut.webp",
+      "MISMATCH: Waffles -> DB: None, Expected: /images/menu/desserts/waffles.webp",
+      "MISMATCH: Pancakes -> DB: None, Expected: /images/menu/desserts/pancakes.webp",
+      "MISMATCH: Kulfi -> DB: None, Expected: /images/menu/desserts/kulfi.webp",
+      "MISMATCH: Mango Juice -> DB: None, Expected: /images/menu/drinks/mango-juice.webp",
+      "MISMATCH: Apple Juice -> DB: None, Expected: /images/menu/drinks/apple-juice.webp",
+      "MISMATCH: Grape Juice -> DB: None, Expected: /images/menu/drinks/grape-juice.webp",
+      "MISMATCH: Pomegranate Juice -> DB: None, Expected: /images/menu/drinks/pomegranate-juice.webp",
+      "MISMATCH: Lemon Iced Tea -> DB: None, Expected: /images/menu/drinks/lemon-iced-tea.webp",
+      "MISMATCH: Mojito -> DB: None, Expected: /images/menu/drinks/mojito.webp",
+      "MISMATCH: Badam Milk -> DB: None, Expected: /images/menu/drinks/badam-milk.webp"
+    ]
+  }
+}

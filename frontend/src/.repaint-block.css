@@ -279,8 +279,18 @@
 .shell-root .card-image-wrap {
   height: auto;
   aspect-ratio: 4 / 3;
+  overflow: hidden;
   background: var(--pf-surface-3);
   border-bottom: 1px solid var(--pf-line-neutral);
+  border-radius: 12px 12px 0 0;
+}
+
+.shell-root .menu-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
 }
 
 .shell-root .card-header-row h3,

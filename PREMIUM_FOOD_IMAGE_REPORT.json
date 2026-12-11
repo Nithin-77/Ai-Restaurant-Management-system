@@ -1,0 +1,841 @@
+{
+  "report_title": "Paradise Restaurant - Premium Food Photography Upgrade Report",
+  "generated_by": "Premium Food Photography Audit",
+  "photography_standard": "Professional commercial food photography from Wikimedia Commons",
+  "image_format": "WebP (optimized)",
+  "summary": {
+    "total_menu_records": 80,
+    "total_expected_items": 80,
+    "total_image_files_on_disk": 120,
+    "total_unique_files_on_disk": 120,
+    "files_on_disk_duplicates": 0,
+    "expected_images_found": 80,
+    "expected_images_missing": 0,
+    "expected_images_unique": 80,
+    "expected_duplicates": 0,
+    "db_records": 80,
+    "db_unique_urls": 80,
+    "db_urls_all_local": true,
+    "db_urls_all_webp": true,
+    "db_mismatches": 0,
+    "images_replaced": 0,
+    "backup_exists": true,
+    "backup_image_count": 0,
+    "all_images_exist": true,
+    "all_images_unique": true,
+    "all_db_paths_match": true,
+    "categories": {
+      "vegetarian": 20,
+      "non_vegetarian": 20,
+      "desserts": 20,
+      "cool_drinks": 20
+    },
+    "image_source": "Wikimedia Commons (genuine food photography)",
+    "not_ai_generated": true,
+    "not_stock_placeholders": true,
+    "webp_optimized": true
+  },
+  "menu_items": [
+    {
+      "item": "Vegetable Dum Biryani",
+      "image_url": "/images/menu/veg/veg-biryani.webp",
+      "file_exists": true,
+      "file_size_bytes": 133644,
+      "sha256": "aeae9122d592d55103bf99bdf1c8781ab69eb37dbdea054b0a7e7e69a2cd2b94",
+      "db_image_url": "/images/menu/veg/veg-biryani.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Paneer Butter Masala",
+      "image_url": "/images/menu/veg/paneer-butter-masala.webp",
+      "file_exists": true,
+      "file_size_bytes": 149286,
+      "sha256": "b4f65f755d0ff411ea85a17dd0c1b6ab3a1ff3e965a17468cccea83d82d7440e",
+      "db_image_url": "/images/menu/veg/paneer-butter-masala.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Paneer Tikka Masala",
+      "image_url": "/images/menu/veg/paneer-tikka.webp",
+      "file_exists": true,
+      "file_size_bytes": 60458,
+      "sha256": "da50deb91ede393fcb4eb9016252551fe1931b7205643b3bff87b83957854147",
+      "db_image_url": "/images/menu/veg/paneer-tikka.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Palak Paneer",
+      "image_url": "/images/menu/veg/palak-paneer.webp",
+      "file_exists": true,
+      "file_size_bytes": 313484,
+      "sha256": "82a77313d12770d5fa8c4cce97563779f6cffb457c6a5f8a8d6dc7c09b014b55",
+      "db_image_url": "/images/menu/veg/palak-paneer.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Vegetable Korma",
+      "image_url": "/images/menu/veg/vegetable-korma.webp",
+      "file_exists": true,
+      "file_size_bytes": 43794,
+      "sha256": "116d0be9e8e62b6738e4e9df385d788e844884848b55007f8150f129dfbe7171",
+      "db_image_url": "/images/menu/veg/vegetable-korma.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Malai Kofta",
+      "image_url": "/images/menu/veg/malai-kofta.webp",
+      "file_exists": true,
+      "file_size_bytes": 94964,
+      "sha256": "3340ca0f2abf23d9c21711718d89a378dab354ee64a16a25da74eb23ed5d672f",
+      "db_image_url": "/images/menu/veg/malai-kofta.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chana Masala",
+      "image_url": "/images/menu/veg/chana-masala.webp",
+      "file_exists": true,
+      "file_size_bytes": 210404,
+      "sha256": "0712cc55d9347d4040551589fe1328dfbdb9c8d267db5020b1db288c663a9ac0",
+      "db_image_url": "/images/menu/veg/chana-masala.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Dal Makhani",
+      "image_url": "/images/menu/veg/dal-makhani.webp",
+      "file_exists": true,
+      "file_size_bytes": 29270,
+      "sha256": "89540d6980503e3f2aa38d1996d69e9dc70461d8df3cc53341a8d96f1270f05d",
+      "db_image_url": "/images/menu/veg/dal-makhani.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Vegetable Fried Rice",
+      "image_url": "/images/menu/veg/veg-fried-rice.webp",
+      "file_exists": true,
+      "file_size_bytes": 337780,
+      "sha256": "10de7652706355808b0d119fecd7f34b762c6eec227dbdc8ae24da96aa7d4baf",
+      "db_image_url": "/images/menu/veg/veg-fried-rice.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Jeera Rice",
+      "image_url": "/images/menu/veg/jeera-rice.webp",
+      "file_exists": true,
+      "file_size_bytes": 75998,
+      "sha256": "d56e31c3de7d9039d4c9f6f8e9718846a928928b817fa0074d97dac985483160",
+      "db_image_url": "/images/menu/veg/jeera-rice.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Veg Pulao",
+      "image_url": "/images/menu/veg/veg-pulao.webp",
+      "file_exists": true,
+      "file_size_bytes": 107102,
+      "sha256": "18733154c130a3df5d8015eec1ed2f92a8b30587cb96df84be740ad71dd34485",
+      "db_image_url": "/images/menu/veg/veg-pulao.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Aloo Gobi",
+      "image_url": "/images/menu/veg/aloo-gobi.webp",
+      "file_exists": true,
+      "file_size_bytes": 134292,
+      "sha256": "ad0983ccb11b801cbe294e1baca86fd33e3a380141acf943f4167e8b3f57eb87",
+      "db_image_url": "/images/menu/veg/aloo-gobi.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Bhindi Masala",
+      "image_url": "/images/menu/veg/bhindi-masala.webp",
+      "file_exists": true,
+      "file_size_bytes": 375920,
+      "sha256": "94611935ab577ff5b05d7ff4553096a7269bd39bd3f1073f0f59d75f04fd0c4b",
+      "db_image_url": "/images/menu/veg/bhindi-masala.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Mushroom Masala",
+      "image_url": "/images/menu/veg/mushroom-masala.webp",
+      "file_exists": true,
+      "file_size_bytes": 165362,
+      "sha256": "0f446be0fe5a7278c446c8943434dd59184f94ef8aec0963ba59340b30adfdd9",
+      "db_image_url": "/images/menu/veg/mushroom-masala.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Kadai Paneer",
+      "image_url": "/images/menu/veg/kadai-paneer.webp",
+      "file_exists": true,
+      "file_size_bytes": 89158,
+      "sha256": "5019b9fa4a3e889d36d320f8a524d5f1871a95e1906c08cfaa2e9ad7937d1eeb",
+      "db_image_url": "/images/menu/veg/kadai-paneer.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Navratan Korma",
+      "image_url": "/images/menu/veg/navratan-korma.webp",
+      "file_exists": true,
+      "file_size_bytes": 189176,
+      "sha256": "e19fa93e788e325f6798d28e030299de05da6fbe7991158edc8a609efdcdcf2f",
+      "db_image_url": "/images/menu/veg/navratan-korma.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Paneer Bhurji",
+      "image_url": "/images/menu/veg/paneer-bhurji.webp",
+      "file_exists": true,
+      "file_size_bytes": 282286,
+      "sha256": "42abfe802f3010518ae9fd0e71eb6b76cbc5c35810be73783f6788ed59d4f838",
+      "db_image_url": "/images/menu/veg/paneer-bhurji.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Vegetable Jalfrezi",
+      "image_url": "/images/menu/veg/vegetable-jalfrezi.webp",
+      "file_exists": true,
+      "file_size_bytes": 311278,
+      "sha256": "b3d15879dd62cb1bb355278f5253f5e8de63d9bc78cb2afb966babf8b48cd783",
+      "db_image_url": "/images/menu/veg/vegetable-jalfrezi.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Corn Palak",
+      "image_url": "/images/menu/veg/corn-palak.webp",
+      "file_exists": true,
+      "file_size_bytes": 149772,
+      "sha256": "3b47d9998a3100f677124ec6e9c99614f280b88631d65f28ed52377b308ec837",
+      "db_image_url": "/images/menu/veg/corn-palak.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Gobi Manchurian",
+      "image_url": "/images/menu/veg/gobi-manchurian.webp",
+      "file_exists": true,
+      "file_size_bytes": 74370,
+      "sha256": "9872c7915fd31bbaed7722b09e833a1314b4837343fd2598d06ea3d959bf08fa",
+      "db_image_url": "/images/menu/veg/gobi-manchurian.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Hyderabadi Chicken Dum Biryani",
+      "image_url": "/images/menu/non-veg/chicken-biryani.webp",
+      "file_exists": true,
+      "file_size_bytes": 257708,
+      "sha256": "25798763b44c8513366bf3ada6c993279c389f569a86a24708da5a1438949cab",
+      "db_image_url": "/images/menu/non-veg/chicken-biryani.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chicken Butter Masala",
+      "image_url": "/images/menu/non-veg/butter-chicken.webp",
+      "file_exists": true,
+      "file_size_bytes": 126806,
+      "sha256": "4db245aca472656a9c382aa95289f268811113b6d79adb1dceb584a6a7fd6e1d",
+      "db_image_url": "/images/menu/non-veg/butter-chicken.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chicken Tikka Masala",
+      "image_url": "/images/menu/non-veg/chicken-tikka.webp",
+      "file_exists": true,
+      "file_size_bytes": 268238,
+      "sha256": "840c3dfd4765277b24371621701ed4677794fbbe798b603035de798887186412",
+      "db_image_url": "/images/menu/non-veg/chicken-tikka.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chicken Korma",
+      "image_url": "/images/menu/non-veg/chicken-korma.webp",
+      "file_exists": true,
+      "file_size_bytes": 76420,
+      "sha256": "cb43a7bdf188668738808f450fa2ef6530f4d407885377554fcd77b3607c08f1",
+      "db_image_url": "/images/menu/non-veg/chicken-korma.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chicken Chettinad",
+      "image_url": "/images/menu/non-veg/chicken-chettinad.webp",
+      "file_exists": true,
+      "file_size_bytes": 295344,
+      "sha256": "73ae1f7b5da98b773e8eb6ed4ddadb152a8b5ae50a7dd25ce7003757283bd792",
+      "db_image_url": "/images/menu/non-veg/chicken-chettinad.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Mutton Rogan Josh",
+      "image_url": "/images/menu/non-veg/mutton-curry.webp",
+      "file_exists": true,
+      "file_size_bytes": 366876,
+      "sha256": "0c9f4a2e991b6a98928aee1a3fbf7bc2d507672e67b855d659539e60f24bb31d",
+      "db_image_url": "/images/menu/non-veg/mutton-curry.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Mutton Biryani",
+      "image_url": "/images/menu/non-veg/mutton-biryani.webp",
+      "file_exists": true,
+      "file_size_bytes": 323514,
+      "sha256": "c9d0a847739a5a0044677143e5e19690d3896990bd50abc9075d97d8ba6bd801",
+      "db_image_url": "/images/menu/non-veg/mutton-biryani.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Fish Curry",
+      "image_url": "/images/menu/non-veg/fish-curry.webp",
+      "file_exists": true,
+      "file_size_bytes": 222968,
+      "sha256": "9aaef45cce18c9cf22a9c103f89ddfb0652c5948062010dd2a39e87637d95e06",
+      "db_image_url": "/images/menu/non-veg/fish-curry.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Prawn Masala",
+      "image_url": "/images/menu/non-veg/prawn-masala.webp",
+      "file_exists": true,
+      "file_size_bytes": 95572,
+      "sha256": "0f6ad7827d56d02d85fd0a903662e23b32bc73987cc4afd2a0a3eb5287a20425",
+      "db_image_url": "/images/menu/non-veg/prawn-masala.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chicken 65",
+      "image_url": "/images/menu/non-veg/chicken-65.webp",
+      "file_exists": true,
+      "file_size_bytes": 159978,
+      "sha256": "eb57e7593afeb5a07adb8e30213c76683fbd9e4a9f1ea9f5fea416a74054290d",
+      "db_image_url": "/images/menu/non-veg/chicken-65.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Tandoori Chicken",
+      "image_url": "/images/menu/non-veg/tandoori-chicken.webp",
+      "file_exists": true,
+      "file_size_bytes": 148770,
+      "sha256": "4fb75e32b08777cfd150642aa670674137922e2b77a8468fc6cf322f99f5c629",
+      "db_image_url": "/images/menu/non-veg/tandoori-chicken.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chicken Lollipop",
+      "image_url": "/images/menu/non-veg/chicken-lollipop.webp",
+      "file_exists": true,
+      "file_size_bytes": 205216,
+      "sha256": "00a00c2b079c5d785285d57b1078d8387634638c3d09353205c7341b9081df65",
+      "db_image_url": "/images/menu/non-veg/chicken-lollipop.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Mutton Kheema",
+      "image_url": "/images/menu/non-veg/mutton-kheema.webp",
+      "file_exists": true,
+      "file_size_bytes": 138816,
+      "sha256": "4dc64ebdcc8f536855b91efa06b2580c42783b93342cd8f5924ffd35b27f3305",
+      "db_image_url": "/images/menu/non-veg/mutton-kheema.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chicken Kolhapuri",
+      "image_url": "/images/menu/non-veg/chicken-kolhapuri.webp",
+      "file_exists": true,
+      "file_size_bytes": 310864,
+      "sha256": "4d4511cd640152d5a56567c66709121f5833e97f9e1700079bfc3910ad119e2f",
+      "db_image_url": "/images/menu/non-veg/chicken-kolhapuri.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Amritsari Fish",
+      "image_url": "/images/menu/non-veg/amritsari-fish.webp",
+      "file_exists": true,
+      "file_size_bytes": 140522,
+      "sha256": "1407d74fb394ab9f859e11c0988fd5259fe1cdd9b3870bdeae9021995aa1c2af",
+      "db_image_url": "/images/menu/non-veg/amritsari-fish.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chicken Saagwala",
+      "image_url": "/images/menu/non-veg/chicken-saagwala.webp",
+      "file_exists": true,
+      "file_size_bytes": 141646,
+      "sha256": "bf2ad2a8c2faa09f144aeccf7ad0a6d0c42074a2824f36399c8306510a4437c1",
+      "db_image_url": "/images/menu/non-veg/chicken-saagwala.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Egg Curry",
+      "image_url": "/images/menu/non-veg/egg-curry.webp",
+      "file_exists": true,
+      "file_size_bytes": 265332,
+      "sha256": "79434f95720621a1794e40e1afc95dc21fd2f5cdc83b437d2db7f4c7c0e5af60",
+      "db_image_url": "/images/menu/non-veg/egg-curry.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Mutton Korma",
+      "image_url": "/images/menu/non-veg/mutton-korma.webp",
+      "file_exists": true,
+      "file_size_bytes": 43000,
+      "sha256": "005d144dd635b752b74de2ff6991ccce5b857a14d121710072963231f5d1f666",
+      "db_image_url": "/images/menu/non-veg/mutton-korma.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chicken Vindaloo",
+      "image_url": "/images/menu/non-veg/chicken-vindaloo.webp",
+      "file_exists": true,
+      "file_size_bytes": 251888,
+      "sha256": "0efdb4c932dbfe0d8ef157d6df105d14a3d22de50b7c64bc774d9f837ecd316d",
+      "db_image_url": "/images/menu/non-veg/chicken-vindaloo.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Fish Tikka",
+      "image_url": "/images/menu/non-veg/fish-tikka.webp",
+      "file_exists": true,
+      "file_size_bytes": 65024,
+      "sha256": "3c88f0f42f0628e8800f65f811fd6c49577012f71cbf7e3719c9ba4d49e187e4",
+      "db_image_url": "/images/menu/non-veg/fish-tikka.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Gulab Jamun",
+      "image_url": "/images/menu/desserts/gulab-jamun.webp",
+      "file_exists": true,
+      "file_size_bytes": 129738,
+      "sha256": "9123dc5876780e4f2244afdf42c2b37a73539eda72d6c47cb17691f1e99ebac1",
+      "db_image_url": "/images/menu/desserts/gulab-jamun.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Rasmalai",
+      "image_url": "/images/menu/desserts/rasmalai.webp",
+      "file_exists": true,
+      "file_size_bytes": 134372,
+      "sha256": "bc55edb36bef1421f8e744b30416e3d24410bc0e4f575e02d895fbc1059b57f4",
+      "db_image_url": "/images/menu/desserts/rasmalai.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Kesar Kulfi",
+      "image_url": "/images/menu/desserts/kesar-kulfi.webp",
+      "file_exists": true,
+      "file_size_bytes": 63554,
+      "sha256": "caffffdde622f8b901850178776fd6786284b46961a7ff1f6a6cd3db7e598d4e",
+      "db_image_url": "/images/menu/desserts/kesar-kulfi.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Gajar Ka Halwa",
+      "image_url": "/images/menu/desserts/gajar-ka-halwa.webp",
+      "file_exists": true,
+      "file_size_bytes": 254738,
+      "sha256": "9db4bff6d3cc3fca12b2382af79adda75a5ff75d3ee02b2baa30db9b9aea732c",
+      "db_image_url": "/images/menu/desserts/gajar-ka-halwa.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Shahi Tukda",
+      "image_url": "/images/menu/desserts/shahi-tukda.webp",
+      "file_exists": true,
+      "file_size_bytes": 101352,
+      "sha256": "0de2fbdfaa83b980bdbb83e0282aeb7b4d7a19fa8e4d98b2bbeb63c15c5321db",
+      "db_image_url": "/images/menu/desserts/shahi-tukda.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Kaju Katli",
+      "image_url": "/images/menu/desserts/kaju-katli.webp",
+      "file_exists": true,
+      "file_size_bytes": 238998,
+      "sha256": "f006e8239c539f2d622f3eecbb7c8b75bd962739dede77292f9740a39e1cd63b",
+      "db_image_url": "/images/menu/desserts/kaju-katli.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Rasgulla",
+      "image_url": "/images/menu/desserts/rasgulla.webp",
+      "file_exists": true,
+      "file_size_bytes": 171684,
+      "sha256": "57d7e062fd681dea76d51066e87a525e0c27b4a6ae6151274698805c0f8a6218",
+      "db_image_url": "/images/menu/desserts/rasgulla.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Mysore Pak",
+      "image_url": "/images/menu/desserts/mysore-pak.webp",
+      "file_exists": true,
+      "file_size_bytes": 262418,
+      "sha256": "ec3457f1b6527b8c55537eefdedb4979c843be3abaa371be0d17b9dec85432b0",
+      "db_image_url": "/images/menu/desserts/mysore-pak.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Phirni",
+      "image_url": "/images/menu/desserts/phirni.webp",
+      "file_exists": true,
+      "file_size_bytes": 311688,
+      "sha256": "62654e1ff91f9675da4d7beef9a4dd51b0a532eaf78d5cdc147233e8300106d7",
+      "db_image_url": "/images/menu/desserts/phirni.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Jalebi",
+      "image_url": "/images/menu/desserts/jalebi.webp",
+      "file_exists": true,
+      "file_size_bytes": 81428,
+      "sha256": "07037c2c7ef33adac42e9b46f3b95690cb867b7d30d0ed3d675d259f5c6fba88",
+      "db_image_url": "/images/menu/desserts/jalebi.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Malpua",
+      "image_url": "/images/menu/desserts/malpua.webp",
+      "file_exists": true,
+      "file_size_bytes": 265680,
+      "sha256": "4b50953d059c9a016be78071246a4afaaa53f284d65b9f36a3a07552a499d116",
+      "db_image_url": "/images/menu/desserts/malpua.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Kheer",
+      "image_url": "/images/menu/desserts/kheer.webp",
+      "file_exists": true,
+      "file_size_bytes": 142762,
+      "sha256": "c18ef2471303c63e67e39121aff8b48fa7942dfb5b2d4c62582b570f979515fe",
+      "db_image_url": "/images/menu/desserts/kheer.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Sandesh",
+      "image_url": "/images/menu/desserts/sandesh.webp",
+      "file_exists": true,
+      "file_size_bytes": 112682,
+      "sha256": "f59e1bab486e7350e7e93cd744725dbbbdcbb20cdbd94b9dbfd9cc3935d2679c",
+      "db_image_url": "/images/menu/desserts/sandesh.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Cham Cham",
+      "image_url": "/images/menu/desserts/cham-cham.webp",
+      "file_exists": true,
+      "file_size_bytes": 249822,
+      "sha256": "be318457b117c2e7150ea09523c1c055d5fc0ffadd7dafa2208d2bbee0c396dd",
+      "db_image_url": "/images/menu/desserts/cham-cham.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Peda",
+      "image_url": "/images/menu/desserts/peda.webp",
+      "file_exists": true,
+      "file_size_bytes": 42738,
+      "sha256": "1e6789b00a8109d40754cc7e0cbe4edaebfb281c657f9ff4a00052c308e4cb9b",
+      "db_image_url": "/images/menu/desserts/peda.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Modak",
+      "image_url": "/images/menu/desserts/modak.webp",
+      "file_exists": true,
+      "file_size_bytes": 63110,
+      "sha256": "fdc0509f0c0b8a1dd4e366458793bf7e39a8c37469b083c411dcc1eb1fb5fed7",
+      "db_image_url": "/images/menu/desserts/modak.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Besan Ladoo",
+      "image_url": "/images/menu/desserts/besan-ladoo.webp",
+      "file_exists": true,
+      "file_size_bytes": 234708,
+      "sha256": "ba8c2dfc7815e1300c17185cd65ae57f174cb4ebea3d823da628aa3b7e8aa8f9",
+      "db_image_url": "/images/menu/desserts/besan-ladoo.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Coconut Barfi",
+      "image_url": "/images/menu/desserts/coconut-barfi.webp",
+      "file_exists": true,
+      "file_size_bytes": 132610,
+      "sha256": "58cc01e563af7d258d931e6b2f81de7eaefb8be599a9077d9b06c11aa286bd6b",
+      "db_image_url": "/images/menu/desserts/coconut-barfi.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Anjeer Halwa",
+      "image_url": "/images/menu/desserts/anjeer-halwa.webp",
+      "file_exists": true,
+      "file_size_bytes": 264560,
+      "sha256": "2f5d99d355e45008edd3af6a1ae7b44bc18b1ab7d17a193f21b591059dd1d95d",
+      "db_image_url": "/images/menu/desserts/anjeer-halwa.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chocolate Brownie",
+      "image_url": "/images/menu/desserts/chocolate-brownie.webp",
+      "file_exists": true,
+      "file_size_bytes": 34926,
+      "sha256": "e5c58c58695d0c1c95ee877f41a7f485ef416cdb156fc8c9415cd9728019c293",
+      "db_image_url": "/images/menu/desserts/chocolate-brownie.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Mango Lassi",
+      "image_url": "/images/menu/drinks/mango-lassi.webp",
+      "file_exists": true,
+      "file_size_bytes": 98442,
+      "sha256": "fa2a2e53bcfb206c0500a064b4be01da8821d15d3bbd09b416d903e86ddb0d43",
+      "db_image_url": "/images/menu/drinks/mango-lassi.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Sweet Lassi",
+      "image_url": "/images/menu/drinks/sweet-lassi.webp",
+      "file_exists": true,
+      "file_size_bytes": 29954,
+      "sha256": "c7f5403943b7fd8f357cb0394dc0845d1d450bf2d5f8b6524257940718421a63",
+      "db_image_url": "/images/menu/drinks/sweet-lassi.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Salted Lassi",
+      "image_url": "/images/menu/drinks/salted-lassi.webp",
+      "file_exists": true,
+      "file_size_bytes": 102654,
+      "sha256": "4fac683a1daf8cc3f35e66cee72e9795fa2345b3692cdc48622798ea0d56868b",
+      "db_image_url": "/images/menu/drinks/salted-lassi.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Masala Chaas",
+      "image_url": "/images/menu/drinks/masala-chaas.webp",
+      "file_exists": true,
+      "file_size_bytes": 101692,
+      "sha256": "111ff3afd18097c7218c7c587eb29f55f519916c670d4c2c44bd6ccdc0676437",
+      "db_image_url": "/images/menu/drinks/masala-chaas.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Fresh Lime Soda",
+      "image_url": "/images/menu/drinks/fresh-lime-soda.webp",
+      "file_exists": true,
+      "file_size_bytes": 195134,
+      "sha256": "5fa33295bbd19153b5fb26cfda195337a1f6dd2a370397ebbfdc8ef5ff16989b",
+      "db_image_url": "/images/menu/drinks/fresh-lime-soda.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Watermelon Juice",
+      "image_url": "/images/menu/drinks/watermelon-juice.webp",
+      "file_exists": true,
+      "file_size_bytes": 123874,
+      "sha256": "7e522a0258d3af4d64c64cb21da2b9702daafc2764c2844a36489857e5736832",
+      "db_image_url": "/images/menu/drinks/watermelon-juice.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Orange Juice",
+      "image_url": "/images/menu/drinks/orange-juice.webp",
+      "file_exists": true,
+      "file_size_bytes": 100198,
+      "sha256": "0585a075a87e411a1171f8e870621b16506ba00ca663d15af3ad6a1a2da1ea1f",
+      "db_image_url": "/images/menu/drinks/orange-juice.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Pineapple Juice",
+      "image_url": "/images/menu/drinks/pineapple-juice.webp",
+      "file_exists": true,
+      "file_size_bytes": 236964,
+      "sha256": "5ee309e1af82fd8e3e83e59b7407b6cf72af359a2ff81c1b3867105d545413df",
+      "db_image_url": "/images/menu/drinks/pineapple-juice.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Mix Fruit Juice",
+      "image_url": "/images/menu/drinks/mix-fruit-juice.webp",
+      "file_exists": true,
+      "file_size_bytes": 94250,
+      "sha256": "b57c2337b35ac07987a9f068c3c17fd07d578cfa761685fdff00b6ada0eb68b5",
+      "db_image_url": "/images/menu/drinks/mix-fruit-juice.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Cold Coffee",
+      "image_url": "/images/menu/drinks/cold-coffee.webp",
+      "file_exists": true,
+      "file_size_bytes": 94424,
+      "sha256": "632023bebfed2811e07d399d81abe9a179b04c61f3827426c72c96b0c49ce59b",
+      "db_image_url": "/images/menu/drinks/cold-coffee.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Chocolate Milkshake",
+      "image_url": "/images/menu/drinks/chocolate-milkshake.webp",
+      "file_exists": true,
+      "file_size_bytes": 109846,
+      "sha256": "7745d02e9dfc2b0d6591572413ca6b302521a5dc503c9c717f17b5dd4768340f",
+      "db_image_url": "/images/menu/drinks/chocolate-milkshake.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Strawberry Milkshake",
+      "image_url": "/images/menu/drinks/strawberry-milkshake.webp",
+      "file_exists": true,
+      "file_size_bytes": 25138,
+      "sha256": "6733a46e18121a88bb71e44b4c8161b94a6a8590f7df32b66a251772e9f64756",
+      "db_image_url": "/images/menu/drinks/strawberry-milkshake.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Vanilla Milkshake",
+      "image_url": "/images/menu/drinks/vanilla-milkshake.webp",
+      "file_exists": true,
+      "file_size_bytes": 109092,
+      "sha256": "a8fc3c538e6fb51a621d2d90014f4a2962923eb3b3861b62708490f95da784ed",
+      "db_image_url": "/images/menu/drinks/vanilla-milkshake.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Oreo Milkshake",
+      "image_url": "/images/menu/drinks/oreo-milkshake.webp",
+      "file_exists": true,
+      "file_size_bytes": 103420,
+      "sha256": "8d60a558176b64f813f16e8441803d030f94a853ac48ca76e45131faae17203c",
+      "db_image_url": "/images/menu/drinks/oreo-milkshake.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Mango Milkshake",
+      "image_url": "/images/menu/drinks/mango-milkshake.webp",
+      "file_exists": true,
+      "file_size_bytes": 37032,
+      "sha256": "2787d6d9f3283299da28fa5b8d1f182a2db1040de2582d05232139b0ff2eea33",
+      "db_image_url": "/images/menu/drinks/mango-milkshake.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Virgin Mojito",
+      "image_url": "/images/menu/drinks/mojito.webp",
+      "file_exists": true,
+      "file_size_bytes": 199982,
+      "sha256": "8e48ba714bc0981464771568c353de5a7ad24d5c412ded4b397e93b3e5080f23",
+      "db_image_url": "/images/menu/drinks/mojito.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Blue Lagoon",
+      "image_url": "/images/menu/drinks/blue-lagoon.webp",
+      "file_exists": true,
+      "file_size_bytes": 147012,
+      "sha256": "faa5b9ec83f2bb867248daafcb2ecd9cf772908809479137e7633d4345d7328c",
+      "db_image_url": "/images/menu/drinks/blue-lagoon.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Cranberry Cooler",
+      "image_url": "/images/menu/drinks/cranberry-cooler.webp",
+      "file_exists": true,
+      "file_size_bytes": 162288,
+      "sha256": "3d5849672e513cad82963fc18065c2743aef3032aaa2fa1341a80fe383a91ecd",
+      "db_image_url": "/images/menu/drinks/cranberry-cooler.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Iced Tea",
+      "image_url": "/images/menu/drinks/iced-tea.webp",
+      "file_exists": true,
+      "file_size_bytes": 157346,
+      "sha256": "ed57997dbfb9baf7f6f52d36c8e3731630f4095a3bb29dd0902b96036e0598f9",
+      "db_image_url": "/images/menu/drinks/iced-tea.webp",
+      "db_matches": true,
+      "unique": true
+    },
+    {
+      "item": "Rose Falooda",
+      "image_url": "/images/menu/drinks/rose-falooda.webp",
+      "file_exists": true,
+      "file_size_bytes": 49314,
+      "sha256": "bc1c3e28893688f7f610e1ee5af99452d2a16f5ba3ec924aa6514a3be97ee133",
+      "db_image_url": "/images/menu/drinks/rose-falooda.webp",
+      "db_matches": true,
+      "unique": true
+    }
+  ],
+  "issues": []
+}

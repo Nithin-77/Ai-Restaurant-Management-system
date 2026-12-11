@@ -1,475 +1,494 @@
 {
   "successful": [
     [
-      "Corn Palak",
+      "Vegetable Dum Biryani",
       "Veg",
-      "corn-palak"
-    ],
-    [
-      "Gobi Manchurian",
-      "Veg",
-      "gobi-manchurian"
-    ],
-    [
-      "Malai Kofta",
-      "Veg",
-      "malai-kofta"
-    ],
-    [
-      "Navratan Korma",
-      "Veg",
-      "navratan-korma"
-    ],
-    [
-      "Palak Paneer",
-      "Veg",
-      "palak-paneer"
-    ],
-    [
-      "Paneer Bhurji",
-      "Veg",
-      "paneer-bhurji"
-    ],
-    [
-      "Paneer Butter Masala",
-      "Veg",
-      "paneer-butter-masala"
+      "vegetable-dum-biryani.jpg",
+      "Downloaded"
     ],
     [
       "Paneer Tikka Masala",
       "Veg",
-      "paneer-tikka-masala"
+      "paneer-tikka-masala.jpg",
+      "Downloaded"
     ],
     [
-      "Veg Pulao",
+      "Palak Paneer",
       "Veg",
-      "veg-pulao"
-    ],
-    [
-      "Vegetable Dum Biryani",
-      "Veg",
-      "vegetable-dum-biryani"
-    ],
-    [
-      "Vegetable Fried Rice",
-      "Veg",
-      "vegetable-fried-rice"
-    ],
-    [
-      "Vegetable Jalfrezi",
-      "Veg",
-      "vegetable-jalfrezi"
+      "palak-paneer.jpg",
+      "Downloaded"
     ],
     [
       "Vegetable Korma",
       "Veg",
-      "vegetable-korma"
+      "vegetable-korma.jpg",
+      "Downloaded"
     ],
     [
-      "Amritsari Fish",
-      "Non-Veg",
-      "amritsari-fish"
-    ],
-    [
-      "Chicken 65",
-      "Non-Veg",
-      "chicken-65"
-    ],
-    [
-      "Chicken Butter Masala",
-      "Non-Veg",
-      "chicken-butter-masala"
-    ],
-    [
-      "Chicken Chettinad",
-      "Non-Veg",
-      "chicken-chettinad"
-    ],
-    [
-      "Chicken Kolhapuri",
-      "Non-Veg",
-      "chicken-kolhapuri"
-    ],
-    [
-      "Chicken Korma",
-      "Non-Veg",
-      "chicken-korma"
-    ],
-    [
-      "Chicken Lollipop",
-      "Non-Veg",
-      "chicken-lollipop"
-    ],
-    [
-      "Chicken Vindaloo",
-      "Non-Veg",
-      "chicken-vindaloo"
-    ],
-    [
-      "Egg Curry",
-      "Non-Veg",
-      "egg-curry"
-    ],
-    [
-      "Fish Curry",
-      "Non-Veg",
-      "fish-curry"
-    ],
-    [
-      "Fish Tikka",
-      "Non-Veg",
-      "fish-tikka"
-    ],
-    [
-      "Hyderabadi Chicken Dum Biryani",
-      "Non-Veg",
-      "hyderabadi-chicken-dum-biryani"
-    ],
-    [
-      "Mutton Biryani",
-      "Non-Veg",
-      "mutton-biryani"
-    ],
-    [
-      "Mutton Kheema",
-      "Non-Veg",
-      "mutton-kheema"
-    ],
-    [
-      "Mutton Rogan Josh",
-      "Non-Veg",
-      "mutton-rogan-josh"
-    ],
-    [
-      "Prawn Masala",
-      "Non-Veg",
-      "prawn-masala"
-    ],
-    [
-      "Tandoori Chicken",
-      "Non-Veg",
-      "tandoori-chicken"
-    ],
-    [
-      "Besan Ladoo",
-      "Desserts",
-      "besan-ladoo"
-    ],
-    [
-      "Cham Cham",
-      "Desserts",
-      "cham-cham"
-    ],
-    [
-      "Chocolate Brownie",
-      "Desserts",
-      "chocolate-brownie"
-    ],
-    [
-      "Coconut Barfi",
-      "Desserts",
-      "coconut-barfi"
-    ],
-    [
-      "Gajar Ka Halwa",
-      "Desserts",
-      "gajar-ka-halwa"
-    ],
-    [
-      "Gulab Jamun",
-      "Desserts",
-      "gulab-jamun"
-    ],
-    [
-      "Jalebi",
-      "Desserts",
-      "jalebi"
-    ],
-    [
-      "Kaju Katli",
-      "Desserts",
-      "kaju-katli"
-    ],
-    [
-      "Kesar Kulfi",
-      "Desserts",
-      "kesar-kulfi"
-    ],
-    [
-      "Kheer",
-      "Desserts",
-      "kheer"
-    ],
-    [
-      "Modak",
-      "Desserts",
-      "modak"
-    ],
-    [
-      "Mysore Pak",
-      "Desserts",
-      "mysore-pak"
-    ],
-    [
-      "Peda",
-      "Desserts",
-      "peda"
-    ],
-    [
-      "Phirni",
-      "Desserts",
-      "phirni"
-    ],
-    [
-      "Rasgulla",
-      "Desserts",
-      "rasgulla"
-    ],
-    [
-      "Rasmalai",
-      "Desserts",
-      "rasmalai"
-    ],
-    [
-      "Sandesh",
-      "Desserts",
-      "sandesh"
-    ],
-    [
-      "Shahi Tukda",
-      "Desserts",
-      "shahi-tukda"
-    ],
-    [
-      "Chocolate Milkshake",
-      "Cool Drinks",
-      "chocolate-milkshake"
-    ],
-    [
-      "Cold Coffee",
-      "Cool Drinks",
-      "cold-coffee"
-    ],
-    [
-      "Cranberry Cooler",
-      "Cool Drinks",
-      "cranberry-cooler"
-    ],
-    [
-      "Fresh Lime Soda",
-      "Cool Drinks",
-      "fresh-lime-soda"
-    ],
-    [
-      "Mango Lassi",
-      "Cool Drinks",
-      "mango-lassi"
-    ],
-    [
-      "Mango Milkshake",
-      "Cool Drinks",
-      "mango-milkshake"
-    ],
-    [
-      "Masala Chaas",
-      "Cool Drinks",
-      "masala-chaas"
-    ],
-    [
-      "Mix Fruit Juice",
-      "Cool Drinks",
-      "mix-fruit-juice"
-    ],
-    [
-      "Orange Juice",
-      "Cool Drinks",
-      "orange-juice"
-    ],
-    [
-      "Oreo Milkshake",
-      "Cool Drinks",
-      "oreo-milkshake"
-    ],
-    [
-      "Pineapple Juice",
-      "Cool Drinks",
-      "pineapple-juice"
-    ],
-    [
-      "Rose Falooda",
-      "Cool Drinks",
-      "rose-falooda"
-    ],
-    [
-      "Salted Lassi",
-      "Cool Drinks",
-      "salted-lassi"
-    ],
-    [
-      "Strawberry Milkshake",
-      "Cool Drinks",
-      "strawberry-milkshake"
-    ],
-    [
-      "Sweet Lassi",
-      "Cool Drinks",
-      "sweet-lassi"
-    ],
-    [
-      "Vanilla Milkshake",
-      "Cool Drinks",
-      "vanilla-milkshake"
-    ],
-    [
-      "Virgin Mojito",
-      "Cool Drinks",
-      "virgin-mojito"
-    ],
-    [
-      "Watermelon Juice",
-      "Cool Drinks",
-      "watermelon-juice"
+      "Malai Kofta",
+      "Veg",
+      "malai-kofta.jpg",
+      "Downloaded"
     ],
     [
       "Chana Masala",
       "Veg",
       "chana-masala.jpg",
-      "File already existed"
+      "Downloaded"
     ],
     [
       "Dal Makhani",
       "Veg",
       "dal-makhani.jpg",
-      "File already existed"
+      "Downloaded"
+    ],
+    [
+      "Vegetable Fried Rice",
+      "Veg",
+      "vegetable-fried-rice.jpg",
+      "Downloaded"
     ],
     [
       "Jeera Rice",
       "Veg",
       "jeera-rice.jpg",
-      "File already existed"
+      "Downloaded"
     ],
     [
       "Aloo Gobi",
       "Veg",
       "aloo-gobi.jpg",
-      "File already existed"
+      "Downloaded"
     ],
     [
       "Bhindi Masala",
       "Veg",
       "bhindi-masala.jpg",
-      "File already existed"
+      "Downloaded"
     ],
     [
       "Mushroom Masala",
       "Veg",
       "mushroom-masala.jpg",
-      "File already existed"
+      "Downloaded"
+    ],
+    [
+      "Veg Pulao",
+      "Veg",
+      "veg-pulao.jpg",
+      "Downloaded"
+    ],
+    [
+      "Navratan Korma",
+      "Veg",
+      "navratan-korma.jpg",
+      "Downloaded"
+    ],
+    [
+      "Paneer Bhurji",
+      "Veg",
+      "paneer-bhurji.jpg",
+      "Downloaded"
+    ],
+    [
+      "Vegetable Jalfrezi",
+      "Veg",
+      "vegetable-jalfrezi.jpg",
+      "Downloaded"
+    ],
+    [
+      "Corn Palak",
+      "Veg",
+      "corn-palak.jpg",
+      "Downloaded"
+    ],
+    [
+      "Gobi Manchurian",
+      "Veg",
+      "gobi-manchurian.jpg",
+      "Downloaded"
+    ],
+    [
+      "Hyderabadi Chicken Dum Biryani",
+      "Non-Veg",
+      "hyderabadi-chicken-dum-biryani.jpg",
+      "Downloaded"
+    ],
+    [
+      "Chicken Butter Masala",
+      "Non-Veg",
+      "chicken-butter-masala.jpg",
+      "Downloaded"
     ],
     [
       "Chicken Tikka Masala",
       "Non-Veg",
       "chicken-tikka-masala.jpg",
-      "File already existed"
+      "Downloaded"
     ],
     [
-      "Chicken Saagwala",
+      "Chicken Korma",
       "Non-Veg",
-      "chicken-saagwala.jpg",
-      "File already existed"
+      "chicken-korma.jpg",
+      "Downloaded"
+    ],
+    [
+      "Chicken Chettinad",
+      "Non-Veg",
+      "chicken-chettinad.jpg",
+      "Downloaded"
+    ],
+    [
+      "Mutton Rogan Josh",
+      "Non-Veg",
+      "mutton-rogan-josh.jpg",
+      "Downloaded"
+    ],
+    [
+      "Mutton Biryani",
+      "Non-Veg",
+      "mutton-biryani.jpg",
+      "Downloaded"
+    ],
+    [
+      "Fish Curry",
+      "Non-Veg",
+      "fish-curry.jpg",
+      "Downloaded"
+    ],
+    [
+      "Prawn Masala",
+      "Non-Veg",
+      "prawn-masala.jpg",
+      "Downloaded"
+    ],
+    [
+      "Chicken 65",
+      "Non-Veg",
+      "chicken-65.jpg",
+      "Downloaded"
+    ],
+    [
+      "Tandoori Chicken",
+      "Non-Veg",
+      "tandoori-chicken.jpg",
+      "Downloaded"
+    ],
+    [
+      "Chicken Lollipop",
+      "Non-Veg",
+      "chicken-lollipop.jpg",
+      "Downloaded"
+    ],
+    [
+      "Mutton Kheema",
+      "Non-Veg",
+      "mutton-kheema.jpg",
+      "Downloaded"
+    ],
+    [
+      "Chicken Kolhapuri",
+      "Non-Veg",
+      "chicken-kolhapuri.jpg",
+      "Downloaded"
+    ],
+    [
+      "Amritsari Fish",
+      "Non-Veg",
+      "amritsari-fish.jpg",
+      "Downloaded"
+    ],
+    [
+      "Egg Curry",
+      "Non-Veg",
+      "egg-curry.jpg",
+      "Downloaded"
     ],
     [
       "Mutton Korma",
       "Non-Veg",
       "mutton-korma.jpg",
-      "File already existed"
+      "Downloaded"
+    ],
+    [
+      "Chicken Vindaloo",
+      "Non-Veg",
+      "chicken-vindaloo.jpg",
+      "Downloaded"
+    ],
+    [
+      "Fish Tikka",
+      "Non-Veg",
+      "fish-tikka.jpg",
+      "Downloaded"
+    ],
+    [
+      "Gulab Jamun",
+      "Desserts",
+      "gulab-jamun.jpg",
+      "Downloaded"
+    ],
+    [
+      "Rasmalai",
+      "Desserts",
+      "rasmalai.jpg",
+      "Downloaded"
+    ],
+    [
+      "Kesar Kulfi",
+      "Desserts",
+      "kesar-kulfi.jpg",
+      "Downloaded"
+    ],
+    [
+      "Gajar Ka Halwa",
+      "Desserts",
+      "gajar-ka-halwa.jpg",
+      "Downloaded"
+    ],
+    [
+      "Shahi Tukda",
+      "Desserts",
+      "shahi-tukda.jpg",
+      "Downloaded"
+    ],
+    [
+      "Kaju Katli",
+      "Desserts",
+      "kaju-katli.jpg",
+      "Downloaded"
+    ],
+    [
+      "Rasgulla",
+      "Desserts",
+      "rasgulla.jpg",
+      "Downloaded"
+    ],
+    [
+      "Mysore Pak",
+      "Desserts",
+      "mysore-pak.jpg",
+      "Downloaded"
+    ],
+    [
+      "Phirni",
+      "Desserts",
+      "phirni.jpg",
+      "Downloaded"
+    ]
+  ],
+  "failed": [
+    [
+      "Paneer Butter Masala",
+      "Veg",
+      "paneer-butter-masala.jpg",
+      "Download failed: Image size (199756800 pixels) exceeds limit of 178956970 pixels, could be decompression bomb DOS attack."
+    ],
+    [
+      "Veg Pulao",
+      "Veg",
+      "veg-pulao.jpg",
+      "No search results"
+    ],
+    [
+      "Paneer Butter Masala",
+      "Veg",
+      "paneer-butter-masala.jpg",
+      "Download failed: Image size (199756800 pixels) exceeds limit of 178956970 pixels, could be decompression bomb DOS attack."
+    ],
+    [
+      "Chicken Saagwala",
+      "Non-Veg",
+      "chicken-saagwala.jpg",
+      "No search results"
+    ],
+    [
+      "Jalebi",
+      "Desserts",
+      "jalebi.jpg",
+      "No search results"
     ],
     [
       "Malpua",
       "Desserts",
       "malpua.jpg",
-      "File already existed"
+      "No search results"
+    ],
+    [
+      "Kheer",
+      "Desserts",
+      "kheer.jpg",
+      "No search results"
+    ],
+    [
+      "Sandesh",
+      "Desserts",
+      "sandesh.jpg",
+      "No search results"
+    ],
+    [
+      "Cham Cham",
+      "Desserts",
+      "cham-cham.jpg",
+      "No search results"
+    ],
+    [
+      "Peda",
+      "Desserts",
+      "peda.jpg",
+      "No search results"
+    ],
+    [
+      "Modak",
+      "Desserts",
+      "modak.jpg",
+      "No search results"
+    ],
+    [
+      "Besan Ladoo",
+      "Desserts",
+      "besan-ladoo.jpg",
+      "No search results"
+    ],
+    [
+      "Coconut Barfi",
+      "Desserts",
+      "coconut-barfi.jpg",
+      "No search results"
     ],
     [
       "Anjeer Halwa",
       "Desserts",
       "anjeer-halwa.jpg",
-      "File already existed"
+      "No search results"
+    ],
+    [
+      "Chocolate Brownie",
+      "Desserts",
+      "chocolate-brownie.jpg",
+      "No search results"
+    ],
+    [
+      "Mango Lassi",
+      "Cool Drinks",
+      "mango-lassi.jpg",
+      "No search results"
+    ],
+    [
+      "Sweet Lassi",
+      "Cool Drinks",
+      "sweet-lassi.jpg",
+      "No search results"
+    ],
+    [
+      "Salted Lassi",
+      "Cool Drinks",
+      "salted-lassi.jpg",
+      "No search results"
+    ],
+    [
+      "Masala Chaas",
+      "Cool Drinks",
+      "masala-chaas.jpg",
+      "No search results"
+    ],
+    [
+      "Fresh Lime Soda",
+      "Cool Drinks",
+      "fresh-lime-soda.jpg",
+      "No search results"
+    ],
+    [
+      "Watermelon Juice",
+      "Cool Drinks",
+      "watermelon-juice.jpg",
+      "No search results"
+    ],
+    [
+      "Orange Juice",
+      "Cool Drinks",
+      "orange-juice.jpg",
+      "No search results"
+    ],
+    [
+      "Pineapple Juice",
+      "Cool Drinks",
+      "pineapple-juice.jpg",
+      "No search results"
+    ],
+    [
+      "Mix Fruit Juice",
+      "Cool Drinks",
+      "mix-fruit-juice.jpg",
+      "No search results"
+    ],
+    [
+      "Cold Coffee",
+      "Cool Drinks",
+      "cold-coffee.jpg",
+      "No search results"
+    ],
+    [
+      "Chocolate Milkshake",
+      "Cool Drinks",
+      "chocolate-milkshake.jpg",
+      "No search results"
+    ],
+    [
+      "Strawberry Milkshake",
+      "Cool Drinks",
+      "strawberry-milkshake.jpg",
+      "No search results"
+    ],
+    [
+      "Vanilla Milkshake",
+      "Cool Drinks",
+      "vanilla-milkshake.jpg",
+      "No search results"
+    ],
+    [
+      "Oreo Milkshake",
+      "Cool Drinks",
+      "oreo-milkshake.jpg",
+      "No search results"
+    ],
+    [
+      "Mango Milkshake",
+      "Cool Drinks",
+      "mango-milkshake.jpg",
+      "No search results"
+    ],
+    [
+      "Virgin Mojito",
+      "Cool Drinks",
+      "virgin-mojito.jpg",
+      "No search results"
     ],
     [
       "Blue Lagoon",
       "Cool Drinks",
       "blue-lagoon.jpg",
-      "File already existed"
+      "No search results"
+    ],
+    [
+      "Cranberry Cooler",
+      "Cool Drinks",
+      "cranberry-cooler.jpg",
+      "No search results"
     ],
     [
       "Iced Tea",
       "Cool Drinks",
       "iced-tea.jpg",
-      "File already existed"
+      "No search results"
     ],
     [
-      "Chicken Saagwala",
-      "Non-Veg",
-      "chicken-saagwala.jpg",
-      "Downloaded via 'Chicken Saag'"
-    ],
-    [
-      "Chicken Tikka Masala",
-      "Non-Veg",
-      "chicken-tikka-masala.jpg",
-      "Downloaded via 'Chicken Tikka Masala'"
-    ],
-    [
-      "Mutton Korma",
-      "Non-Veg",
-      "mutton-korma.jpg",
-      "Downloaded via 'Mutton Korma'"
-    ],
-    [
-      "Anjeer Halwa",
-      "Desserts",
-      "anjeer-halwa.jpg",
-      "Downloaded via 'Anjeer'"
-    ],
-    [
-      "Malpua",
-      "Desserts",
-      "malpua.jpg",
-      "Downloaded via 'Malpua'"
-    ],
-    [
-      "Blue Lagoon",
+      "Rose Falooda",
       "Cool Drinks",
-      "blue-lagoon.jpg",
-      "Downloaded via 'Blue Lagoon drink'"
-    ],
-    [
-      "Mutton Korma",
-      "Non-Veg",
-      "mutton-korma.jpg",
-      "Downloaded via 'Mutton Korma'"
-    ],
-    [
-      "Chicken Saagwala",
-      "Non-Veg",
-      "chicken-saagwala.jpg",
-      "Downloaded via 'Chicken Palak'"
-    ],
-    [
-      "Mutton Korma",
-      "Non-Veg",
-      "mutton-korma.jpg",
-      "Downloaded"
-    ],
-    [
-      "Anjeer Halwa",
-      "Desserts",
-      "anjeer-halwa.jpg",
-      "Downloaded"
+      "rose-falooda.jpg",
+      "No search results"
     ]
   ],
-  "failed": [],
   "skipped": [
     [
       "Kadai Paneer",

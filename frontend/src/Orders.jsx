@@ -1037,10 +1037,9 @@ const filteredHeaders = filterStatus === "All"
  </tbody>
  </table>
  </div>
- )}
- </div>
-
- {/* Order Detail Modal */}
+)}
+  
+  {/* Order Detail Modal */}
  {selectedHeader && (
  <div className="modal-backdrop"onClick={() =>setSelectedHeader(null)}>
  <div className="order-detail-modal"onClick={(e) =>e.stopPropagation()}>
@@ -1187,8 +1186,7 @@ const filteredHeaders = filterStatus === "All"
   {payBusy ? "Reading payment records…" : ""}
   </p>
   ) : (
-  <>
-  {billPayments.payments.length === 0 ? (
+  billPayments.payments.length === 0 ? (
   <p className="pay-panel-note">
   No payment has been requested for this bill yet.
   </p>
@@ -1304,10 +1302,12 @@ const filteredHeaders = filterStatus === "All"
   </div>
   </div>
   ))}
-  </div>
-))}
+</div>
+  ))}
+</div>
+  )}
 
-  {selectedHeader.payment_status !== "paid" && (
+   {selectedHeader.payment_status !== "paid" && (
   <div className="pay-attempt-actions">
   <button
   className="action-btn"
@@ -1325,30 +1325,18 @@ const filteredHeaders = filterStatus === "All"
 
   {payNotice && <p className="pay-panel-note">{payNotice}</p>}
 
-  <p className="pay-panel-note">
-  A bill is marked paid only when the payment provider
-  confirms it. Displaying a QR, scanning it, and a
-  guest saying they have paid all leave it UNPAID.
-<<<<<<< HEAD
-  </p>
-  )}
-  </>
-=======
+<p className="pay-panel-note">
+   A bill is marked paid only when the payment provider
+   confirms it. Displaying a QR, scanning it, and a
+   guest saying they have paid all leave it UNPAID.
 </p>
->>>>>>> 9a49519f (Update Paradise Restaurant AI Management System)
+  </div>
+  </div>
   </div>
   )}
   </div>
-  </div>
-  </div>
-<<<<<<< HEAD
- </div>
- );
-=======
-  )}
   </div>
   );
->>>>>>> 9a49519f (Update Paradise Restaurant AI Management System)
 }
 
 export { PaymentsAndBills };

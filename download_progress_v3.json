@@ -1,0 +1,485 @@
+{
+  "successful": [
+    [
+      "Paneer Butter Masala",
+      "Veg",
+      "paneer-butter-masala.webp",
+      "Downloaded from Wikimedia Commons (paneer butter masala)"
+    ],
+    [
+      "Kadai Paneer",
+      "Veg",
+      "kadai-paneer.webp",
+      "Downloaded from Wikimedia Commons (kadai paneer)"
+    ],
+    [
+      "Shahi Paneer",
+      "Veg",
+      "shahi-paneer.webp",
+      "Downloaded from Wikimedia Commons (shahi paneer)"
+    ],
+    [
+      "Palak Paneer",
+      "Veg",
+      "palak-paneer.webp",
+      "Downloaded from Wikimedia Commons (palak paneer)"
+    ],
+    [
+      "Mushroom Masala",
+      "Veg",
+      "mushroom-masala.webp",
+      "Downloaded from Wikimedia Commons (mushroom masala curry)"
+    ],
+    [
+      "Veg Biryani",
+      "Veg",
+      "veg-biryani.webp",
+      "Downloaded from Wikimedia Commons (vegetable biryani)"
+    ],
+    [
+      "Veg Fried Rice",
+      "Veg",
+      "veg-fried-rice.webp",
+      "Downloaded from Wikimedia Commons (vegetable fried rice)"
+    ],
+    [
+      "Paneer Tikka",
+      "Veg",
+      "paneer-tikka.webp",
+      "Downloaded from Wikimedia Commons (paneer tikka)"
+    ],
+    [
+      "Gobi Manchurian",
+      "Veg",
+      "gobi-manchurian.webp",
+      "Downloaded from Wikimedia Commons (gobi manchurian)"
+    ],
+    [
+      "Veg Noodles",
+      "Veg",
+      "veg-noodles.webp",
+      "Downloaded from Wikimedia Commons (vegetable noodles)"
+    ],
+    [
+      "Dal Makhani",
+      "Veg",
+      "dal-makhani.webp",
+      "Downloaded from Wikimedia Commons (dal makhani)"
+    ],
+    [
+      "Chole Bhature",
+      "Veg",
+      "chole-bhature.webp",
+      "Downloaded from Wikimedia Commons (chole bhature)"
+    ],
+    [
+      "Masala Dosa",
+      "Veg",
+      "masala-dosa.webp",
+      "Downloaded from Wikimedia Commons (masala dosa)"
+    ],
+    [
+      "Idli Sambar",
+      "Veg",
+      "idli-sambar.webp",
+      "Downloaded from Wikimedia Commons (idli sambar)"
+    ],
+    [
+      "Aloo Paratha",
+      "Veg",
+      "aloo-paratha.webp",
+      "Downloaded from Wikimedia Commons (aloo paratha)"
+    ],
+    [
+      "Veg Pulao",
+      "Veg",
+      "veg-pulao.webp",
+      "Downloaded from Wikimedia Commons (veg pulao)"
+    ],
+    [
+      "Malai Kofta",
+      "Veg",
+      "malai-kofta.webp",
+      "Downloaded from Wikimedia Commons (malai kofta)"
+    ],
+    [
+      "Veg Pizza",
+      "Veg",
+      "veg-pizza.webp",
+      "Downloaded from Wikimedia Commons (vegetable pizza)"
+    ],
+    [
+      "Veg Burger",
+      "Veg",
+      "veg-burger.webp",
+      "Downloaded from Wikimedia Commons (vegetable burger)"
+    ],
+    [
+      "Paneer Fried Rice",
+      "Veg",
+      "paneer-fried-rice.webp",
+      "Downloaded from Wikimedia Commons (paneer fried rice)"
+    ],
+    [
+      "Chicken Biryani",
+      "Non-Veg",
+      "chicken-biryani.webp",
+      "Downloaded from Wikimedia Commons (chicken biryani)"
+    ],
+    [
+      "Chicken 65",
+      "Non-Veg",
+      "chicken-65.webp",
+      "Downloaded from Wikimedia Commons (chicken 65)"
+    ],
+    [
+      "Butter Chicken",
+      "Non-Veg",
+      "butter-chicken.webp",
+      "Downloaded from Wikimedia Commons (butter chicken)"
+    ],
+    [
+      "Chicken Tikka",
+      "Non-Veg",
+      "chicken-tikka.webp",
+      "Downloaded from Wikimedia Commons (chicken tikka)"
+    ],
+    [
+      "Chicken Fried Rice",
+      "Non-Veg",
+      "chicken-fried-rice.webp",
+      "Downloaded from Wikimedia Commons (chicken fried rice)"
+    ],
+    [
+      "Chicken Lollipop",
+      "Non-Veg",
+      "chicken-lollipop.webp",
+      "Downloaded from Wikimedia Commons (chicken lollipop)"
+    ],
+    [
+      "Chicken Curry",
+      "Non-Veg",
+      "chicken-curry.webp",
+      "Downloaded from Wikimedia Commons (chicken curry)"
+    ],
+    [
+      "Mutton Biryani",
+      "Non-Veg",
+      "mutton-biryani.webp",
+      "Downloaded from Wikimedia Commons (mutton biryani)"
+    ],
+    [
+      "Mutton Curry",
+      "Non-Veg",
+      "mutton-curry.webp",
+      "Downloaded from Wikimedia Commons (mutton curry)"
+    ],
+    [
+      "Fish Fry",
+      "Non-Veg",
+      "fish-fry.webp",
+      "Downloaded from Wikimedia Commons (fish fry)"
+    ],
+    [
+      "Fish Curry",
+      "Non-Veg",
+      "fish-curry.webp",
+      "Downloaded from Wikimedia Commons (fish curry)"
+    ],
+    [
+      "Prawn Masala",
+      "Non-Veg",
+      "prawn-masala.webp",
+      "Downloaded from Wikimedia Commons (prawn masala)"
+    ],
+    [
+      "Tandoori Chicken",
+      "Non-Veg",
+      "tandoori-chicken.webp",
+      "Downloaded from Wikimedia Commons (tandoori chicken)"
+    ],
+    [
+      "Chicken Shawarma",
+      "Non-Veg",
+      "chicken-shawarma.webp",
+      "Downloaded from Wikimedia Commons (chicken shawarma)"
+    ],
+    [
+      "Chicken Burger",
+      "Non-Veg",
+      "chicken-burger.webp",
+      "Downloaded from Wikimedia Commons (chicken burger)"
+    ],
+    [
+      "Egg Fried Rice",
+      "Non-Veg",
+      "egg-fried-rice.webp",
+      "Downloaded from Wikimedia Commons (egg fried rice)"
+    ],
+    [
+      "Egg Curry",
+      "Non-Veg",
+      "egg-curry.webp",
+      "Downloaded from Wikimedia Commons (egg curry)"
+    ],
+    [
+      "Chicken Noodles",
+      "Non-Veg",
+      "chicken-noodles.webp",
+      "Downloaded from Wikimedia Commons (chicken noodles)"
+    ],
+    [
+      "Pepper Chicken",
+      "Non-Veg",
+      "pepper-chicken.webp",
+      "Downloaded from Wikimedia Commons (pepper chicken)"
+    ],
+    [
+      "Grilled Chicken",
+      "Non-Veg",
+      "grilled-chicken.webp",
+      "Downloaded from Wikimedia Commons (grilled chicken)"
+    ],
+    [
+      "Chocolate Brownie",
+      "Desserts",
+      "chocolate-brownie.webp",
+      "Downloaded from Wikimedia Commons (chocolate brownie)"
+    ],
+    [
+      "Chocolate Cake",
+      "Desserts",
+      "chocolate-cake.webp",
+      "Downloaded from Wikimedia Commons (chocolate cake)"
+    ],
+    [
+      "Black Forest Cake",
+      "Desserts",
+      "black-forest-cake.webp",
+      "Downloaded from Wikimedia Commons (black forest cake)"
+    ],
+    [
+      "Red Velvet Cake",
+      "Desserts",
+      "red-velvet-cake.webp",
+      "Downloaded from Wikimedia Commons (red velvet cake)"
+    ],
+    [
+      "Gulab Jamun",
+      "Desserts",
+      "gulab-jamun.webp",
+      "Downloaded from Wikimedia Commons (gulab jamun)"
+    ],
+    [
+      "Rasmalai",
+      "Desserts",
+      "rasmalai.webp",
+      "Downloaded from Wikimedia Commons (rasmalai)"
+    ],
+    [
+      "Kaju Katli",
+      "Desserts",
+      "kaju-katli.webp",
+      "Downloaded from Wikimedia Commons (kaju katli)"
+    ],
+    [
+      "Ice Cream Sundae",
+      "Desserts",
+      "ice-cream-sundae.webp",
+      "Downloaded from Wikimedia Commons (Ice Cream Sundae)"
+    ],
+    [
+      "Vanilla Ice Cream",
+      "Desserts",
+      "vanilla-ice-cream.webp",
+      "Downloaded from Wikimedia Commons (vanilla ice cream)"
+    ],
+    [
+      "Chocolate Ice Cream",
+      "Desserts",
+      "chocolate-ice-cream.webp",
+      "Downloaded from Wikimedia Commons (chocolate ice cream)"
+    ],
+    [
+      "Mango Cheesecake",
+      "Desserts",
+      "mango-cheesecake.webp",
+      "Downloaded from Wikimedia Commons (mango cheesecake)"
+    ],
+    [
+      "Strawberry Cheesecake",
+      "Desserts",
+      "strawberry-cheesecake.webp",
+      "Downloaded from Wikimedia Commons (strawberry cheesecake)"
+    ],
+    [
+      "Fruit Salad",
+      "Desserts",
+      "fruit-salad.webp",
+      "Downloaded from Wikimedia Commons (fruit salad)"
+    ],
+    [
+      "Falooda",
+      "Desserts",
+      "falooda.webp",
+      "Downloaded from Wikimedia Commons (falooda)"
+    ],
+    [
+      "Caramel Pudding",
+      "Desserts",
+      "caramel-pudding.webp",
+      "Downloaded from Wikimedia Commons (caramel pudding)"
+    ],
+    [
+      "Tiramisu",
+      "Desserts",
+      "tiramisu.webp",
+      "Downloaded from Wikimedia Commons (tiramisu)"
+    ],
+    [
+      "Donut",
+      "Desserts",
+      "donut.webp",
+      "Downloaded from Wikimedia Commons (donut)"
+    ],
+    [
+      "Waffles",
+      "Desserts",
+      "waffles.webp",
+      "Downloaded from Wikimedia Commons (waffles)"
+    ],
+    [
+      "Pancakes",
+      "Desserts",
+      "pancakes.webp",
+      "Downloaded from Wikimedia Commons (pancakes)"
+    ],
+    [
+      "Kulfi",
+      "Desserts",
+      "kulfi.webp",
+      "Downloaded from Wikimedia Commons (kulfi)"
+    ],
+    [
+      "Fresh Lime Soda",
+      "Cool Drinks",
+      "fresh-lime-soda.webp",
+      "Downloaded from Wikimedia Commons (lime soda)"
+    ],
+    [
+      "Mango Juice",
+      "Cool Drinks",
+      "mango-juice.webp",
+      "Downloaded from Wikimedia Commons (mango juice)"
+    ],
+    [
+      "Orange Juice",
+      "Cool Drinks",
+      "orange-juice.webp",
+      "Downloaded from Wikimedia Commons (orange juice)"
+    ],
+    [
+      "Watermelon Juice",
+      "Cool Drinks",
+      "watermelon-juice.webp",
+      "Downloaded from Wikimedia Commons (watermelon juice)"
+    ],
+    [
+      "Pineapple Juice",
+      "Cool Drinks",
+      "pineapple-juice.webp",
+      "Downloaded from Wikimedia Commons (pineapple juice)"
+    ],
+    [
+      "Apple Juice",
+      "Cool Drinks",
+      "apple-juice.webp",
+      "Downloaded from Wikimedia Commons (apple juice)"
+    ],
+    [
+      "Grape Juice",
+      "Cool Drinks",
+      "grape-juice.webp",
+      "Downloaded from Wikimedia Commons (grape juice)"
+    ],
+    [
+      "Pomegranate Juice",
+      "Cool Drinks",
+      "pomegranate-juice.webp",
+      "Downloaded from Wikimedia Commons (pomegranate juice)"
+    ],
+    [
+      "Strawberry Milkshake",
+      "Cool Drinks",
+      "strawberry-milkshake.webp",
+      "Downloaded from Wikimedia Commons (strawberry milkshake)"
+    ],
+    [
+      "Chocolate Milkshake",
+      "Cool Drinks",
+      "chocolate-milkshake.webp",
+      "Downloaded from Wikimedia Commons (chocolate milkshake)"
+    ],
+    [
+      "Vanilla Milkshake",
+      "Cool Drinks",
+      "vanilla-milkshake.webp",
+      "Downloaded from Wikimedia Commons (vanilla milkshake)"
+    ],
+    [
+      "Oreo Milkshake",
+      "Cool Drinks",
+      "oreo-milkshake.webp",
+      "Downloaded from Wikimedia Commons (oreo milkshake)"
+    ],
+    [
+      "Cold Coffee",
+      "Cool Drinks",
+      "cold-coffee.webp",
+      "Downloaded from Wikimedia Commons (cold coffee)"
+    ],
+    [
+      "Iced Tea",
+      "Cool Drinks",
+      "iced-tea.webp",
+      "Downloaded from Wikimedia Commons (iced tea)"
+    ],
+    [
+      "Lemon Iced Tea",
+      "Cool Drinks",
+      "lemon-iced-tea.webp",
+      "Downloaded from Wikimedia Commons (lemon iced tea)"
+    ],
+    [
+      "Mojito",
+      "Cool Drinks",
+      "mojito.webp",
+      "Downloaded from Wikimedia Commons (mojito drink)"
+    ],
+    [
+      "Blue Lagoon",
+      "Cool Drinks",
+      "blue-lagoon.webp",
+      "Downloaded from Wikimedia Commons (blue curacao drink)"
+    ],
+    [
+      "Badam Milk",
+      "Cool Drinks",
+      "badam-milk.webp",
+      "Downloaded from Wikimedia Commons (badam milk)"
+    ],
+    [
+      "Sweet Lassi",
+      "Cool Drinks",
+      "sweet-lassi.webp",
+      "Downloaded from Wikimedia Commons (sweet lassi)"
+    ],
+    [
+      "Mango Lassi",
+      "Cool Drinks",
+      "mango-lassi.webp",
+      "Downloaded from Wikimedia Commons (mango lassi)"
+    ]
+  ],
+  "failed": []
+}

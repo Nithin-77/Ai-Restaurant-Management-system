@@ -1,0 +1,240 @@
+{
+  "successful": [
+    [
+      "Vegetable Korma",
+      "Veg",
+      "veg/vegetable-korma.webp",
+      "Downloaded from Wikimedia Commons (vegetable korma curry)"
+    ],
+    [
+      "Chana Masala",
+      "Veg",
+      "veg/chana-masala.webp",
+      "Downloaded from Wikimedia Commons (chana masala chickpea curry)"
+    ],
+    [
+      "Jeera Rice",
+      "Veg",
+      "veg/jeera-rice.webp",
+      "Downloaded from Wikimedia Commons (jeera rice cumin rice)"
+    ],
+    [
+      "Aloo Gobi",
+      "Veg",
+      "veg/aloo-gobi.webp",
+      "Downloaded from Wikimedia Commons (aloo gobi potato cauliflower)"
+    ],
+    [
+      "Bhindi Masala",
+      "Veg",
+      "veg/bhindi-masala.webp",
+      "Downloaded from Wikimedia Commons (bhindi masala okra curry)"
+    ],
+    [
+      "Navratan Korma",
+      "Veg",
+      "veg/navratan-korma.webp",
+      "Downloaded from Wikimedia Commons (navratan korma mixed vegetable)"
+    ],
+    [
+      "Paneer Bhurji",
+      "Veg",
+      "veg/paneer-bhurji.webp",
+      "Downloaded from Wikimedia Commons (paneer bhurji scrambled paneer)"
+    ],
+    [
+      "Vegetable Jalfrezi",
+      "Veg",
+      "veg/vegetable-jalfrezi.webp",
+      "Downloaded from Wikimedia Commons (Vegetable Jalfrezi)"
+    ],
+    [
+      "Corn Palak",
+      "Veg",
+      "veg/corn-palak.webp",
+      "Downloaded from Wikimedia Commons (Corn Palak)"
+    ],
+    [
+      "Chicken Korma",
+      "Non-Veg",
+      "non-veg/chicken-korma.webp",
+      "Downloaded from Wikimedia Commons (chicken korma curry)"
+    ],
+    [
+      "Chicken Chettinad",
+      "Non-Veg",
+      "non-veg/chicken-chettinad.webp",
+      "Downloaded from Wikimedia Commons (chicken chettinad)"
+    ],
+    [
+      "Chicken Kolhapuri",
+      "Non-Veg",
+      "non-veg/chicken-kolhapuri.webp",
+      "Downloaded from Wikimedia Commons (chicken kolhapuri)"
+    ],
+    [
+      "Mutton Kheema",
+      "Non-Veg",
+      "non-veg/mutton-kheema.webp",
+      "Downloaded from Wikimedia Commons (Mutton Kheema)"
+    ],
+    [
+      "Mutton Korma",
+      "Non-Veg",
+      "non-veg/mutton-korma.webp",
+      "Downloaded from Wikimedia Commons (mutton korma curry)"
+    ],
+    [
+      "Chicken Vindaloo",
+      "Non-Veg",
+      "non-veg/chicken-vindaloo.webp",
+      "Downloaded from Wikimedia Commons (chicken vindaloo)"
+    ],
+    [
+      "Amritsari Fish",
+      "Non-Veg",
+      "non-veg/amritsari-fish.webp",
+      "Downloaded from Wikimedia Commons (amritsari fish fry)"
+    ],
+    [
+      "Fish Tikka",
+      "Non-Veg",
+      "non-veg/fish-tikka.webp",
+      "Downloaded from Wikimedia Commons (fish tikka)"
+    ],
+    [
+      "Kesar Kulfi",
+      "Desserts",
+      "desserts/kesar-kulfi.webp",
+      "Downloaded from Wikimedia Commons (Kesar Kulfi)"
+    ],
+    [
+      "Gajar Ka Halwa",
+      "Desserts",
+      "desserts/gajar-ka-halwa.webp",
+      "Downloaded from Wikimedia Commons (gajar ka halwa carrot pudding)"
+    ],
+    [
+      "Shahi Tukda",
+      "Desserts",
+      "desserts/shahi-tukda.webp",
+      "Downloaded from Wikimedia Commons (shahi tukda bread pudding)"
+    ],
+    [
+      "Rasgulla",
+      "Desserts",
+      "desserts/rasgulla.webp",
+      "Downloaded from Wikimedia Commons (Rasgulla)"
+    ],
+    [
+      "Mysore Pak",
+      "Desserts",
+      "desserts/mysore-pak.webp",
+      "Downloaded from Wikimedia Commons (Mysore Pak)"
+    ],
+    [
+      "Phirni",
+      "Desserts",
+      "desserts/phirni.webp",
+      "Downloaded from Wikimedia Commons (phirni rice pudding)"
+    ],
+    [
+      "Jalebi",
+      "Desserts",
+      "desserts/jalebi.webp",
+      "Downloaded from Wikimedia Commons (Jalebi)"
+    ],
+    [
+      "Malpua",
+      "Desserts",
+      "desserts/malpua.webp",
+      "Downloaded from Wikimedia Commons (malpua sweet pancake)"
+    ],
+    [
+      "Sandesh",
+      "Desserts",
+      "desserts/sandesh.webp",
+      "Downloaded from Wikimedia Commons (sandesh Bengali cheese sweet)"
+    ],
+    [
+      "Cham Cham",
+      "Desserts",
+      "desserts/cham-cham.webp",
+      "Downloaded from Wikimedia Commons (cham cham chum chum sweet)"
+    ],
+    [
+      "Peda",
+      "Desserts",
+      "desserts/peda.webp",
+      "Downloaded from Wikimedia Commons (Peda)"
+    ],
+    [
+      "Modak",
+      "Desserts",
+      "desserts/modak.webp",
+      "Downloaded from Wikimedia Commons (modak sweet dumpling)"
+    ],
+    [
+      "Besan Ladoo",
+      "Desserts",
+      "desserts/besan-ladoo.webp",
+      "Downloaded from Wikimedia Commons (Besan Ladoo)"
+    ],
+    [
+      "Salted Lassi",
+      "Cool Drinks",
+      "drinks/salted-lassi.webp",
+      "Downloaded from Wikimedia Commons (Salted Lassi)"
+    ],
+    [
+      "Masala Chaas",
+      "Cool Drinks",
+      "drinks/masala-chaas.webp",
+      "Downloaded from Wikimedia Commons (masala chaas spiced buttermilk)"
+    ],
+    [
+      "Mix Fruit Juice",
+      "Cool Drinks",
+      "drinks/mix-fruit-juice.webp",
+      "Downloaded from Wikimedia Commons (mixed fruit juice)"
+    ],
+    [
+      "Mango Milkshake",
+      "Cool Drinks",
+      "drinks/mango-milkshake.webp",
+      "Downloaded from Wikimedia Commons (mango milkshake)"
+    ],
+    [
+      "Rose Falooda",
+      "Cool Drinks",
+      "drinks/rose-falooda.webp",
+      "Downloaded from Wikimedia Commons (rose falooda)"
+    ]
+  ],
+  "failed": [
+    [
+      "Chicken Saagwala",
+      "Non-Veg",
+      "non-veg/chicken-saagwala.webp",
+      "All Wikimedia Commons searches failed"
+    ],
+    [
+      "Coconut Barfi",
+      "Desserts",
+      "desserts/coconut-barfi.webp",
+      "All Wikimedia Commons searches failed"
+    ],
+    [
+      "Anjeer Halwa",
+      "Desserts",
+      "desserts/anjeer-halwa.webp",
+      "All Wikimedia Commons searches failed"
+    ],
+    [
+      "Cranberry Cooler",
+      "Cool Drinks",
+      "drinks/cranberry-cooler.webp",
+      "All Wikimedia Commons searches failed"
+    ]
+  ]
+}
