@@ -30,12 +30,5 @@
       "source": "/(.*)",
       "destination": "/frontend/dist/index.html"
     }
-  ],
-  "env": {
-    "VITE_API_URL": "",
-    "ENVIRONMENT": "production",
-    "PAYMENT_MODE": "development",
-    "PAYMENT_PROVIDER": "development",
-    "ALLOW_LIVE_PAYMENTS": "false"
-  }
+  ]
 }
