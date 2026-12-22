@@ -13,6 +13,7 @@ from sqlalchemy import (
     ForeignKey,
     Index,
 )
+from sqlalchemy.sql import expression
 
 from datetime import datetime
 
@@ -232,7 +233,7 @@ class User(Base):
         Boolean,
         nullable=False,
         default=True,
-        server_default="1",
+        server_default=expression.true(),
     )
 
     # Links a login account to its CRM customer record. The 537 seeded
@@ -420,7 +421,7 @@ class RestaurantTable(Base):
         Boolean,
         nullable=False,
         default=True,
-        server_default="1",
+        server_default=expression.true(),
     )
 
     created_at = Column(DateTime, default=datetime.utcnow)

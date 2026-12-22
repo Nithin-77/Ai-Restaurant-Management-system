@@ -34,7 +34,7 @@ so "served and unpaid" is counted, never corrected.
 
 from datetime import date, datetime, timedelta
 
-from sqlalchemy import func
+from sqlalchemy import Numeric, cast, func
 from sqlalchemy.orm import Session
 
 from models import (
@@ -136,7 +136,7 @@ def _daterange(column, start: date, end: date):
     whole of the final day is included. Comparing `placed_at >= end`
     would silently drop every order placed during the end day.
     """
-    return func.date(column).between(start.isoformat(), end.isoformat())
+    return func.date(column).between(start, end)
 
 
 def _days_between(start: date, end: date) -> list:
@@ -921,8 +921,8 @@ def data_quality_for_window(db: Session, start: date, end: date) -> dict:
         .filter(
             _daterange(Order.created_at, start, end),
             Order.unit_price.isnot(None),
-            func.round(Order.total_price, 2) != (
-                func.round(Order.unit_price * Order.quantity, 2)
+            func.round(cast(Order.total_price, Numeric), 2) != (
+                func.round(cast(Order.unit_price * Order.quantity, Numeric), 2)
             ),
         )
         .scalar()

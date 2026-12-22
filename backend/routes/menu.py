@@ -1,5 +1,6 @@
 import base64
 import binascii
+import os
 import secrets
 from pathlib import Path
 
@@ -37,9 +38,13 @@ router = APIRouter(
 # /static/menu by the app entry point.
 # ============================================================
 
-MENU_IMAGE_DIR = (
-    Path(__file__).resolve().parent.parent / "static" / "menu"
-)
+# Vercel's deployment directory (/var/task) is read-only; only /tmp is writable.
+if os.getenv("VERCEL"):
+    MENU_IMAGE_DIR = Path("/tmp") / "static" / "menu"
+else:
+    MENU_IMAGE_DIR = (
+        Path(__file__).resolve().parent.parent / "static" / "menu"
+    )
 
 ALLOWED_IMAGE_TYPES = {
     "image/jpeg": ".jpg",

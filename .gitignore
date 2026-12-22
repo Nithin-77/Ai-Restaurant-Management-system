@@ -1,13 +1,13 @@
-@"
 # Environment / secrets
 .env
 .env.*
 !.env.example
 
-# Local databases
+# Local databases & certs
 *.db
 *.sqlite
 *.sqlite3
+backend/certs/
 
 # Kilo / local AI configuration
 .kilo/
@@ -29,4 +29,3 @@ dist/
 # OS
 .DS_Store
 Thumbs.db
-"@ | Set-Content .gitignore

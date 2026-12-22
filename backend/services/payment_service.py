@@ -75,7 +75,7 @@ def _daterange(column, start: date, end: date):
     at 23:50 belongs to the day it was placed, not to whichever half-open
     boundary happened to be used.
     """
-    return func.date(column).between(start.isoformat(), end.isoformat())
+    return func.date(column).between(start, end)
 
 
 # Event names come from the Phase 6C vocabulary in event_service, so there

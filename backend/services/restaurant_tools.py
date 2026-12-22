@@ -945,15 +945,16 @@ def get_reservation_metrics(db: Session, params: dict) -> dict:
     completed = int(by_status.get("Completed", 0))
     closed = cancelled + completed
 
-    by_hour = dict(
+    by_hour_rows = (
         db.query(
-            func.hour(Reservation.reservation_time),
+            func.extract("hour", Reservation.reservation_time),
             func.count(Reservation.id),
         )
         .filter(analytics._daterange(Reservation.created_at, start, end))
-        .group_by(func.hour(Reservation.reservation_time))
+        .group_by(func.extract("hour", Reservation.reservation_time))
         .all()
     )
+    by_hour = {int(hour): count for hour, count in by_hour_rows if hour is not None}
 
     busiest_hour = (
         max(by_hour.items(), key=lambda row: row[1])[0]

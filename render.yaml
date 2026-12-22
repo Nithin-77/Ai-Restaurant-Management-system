@@ -7,8 +7,10 @@ services:
     startCommand: "uvicorn main:app --host 0.0.0.0 --port $PORT"
     envVars:
       - key: DATABASE_URL
-        description: MySQL 8 connection string (required)
+        description: Supabase PostgreSQL connection string (Session Pooler URI, required)
         required: true
+      - key: DB_SSL_MODE
+        value: require
       - key: SECRET_KEY
         generateValue: true
       - key: ENVIRONMENT
@@ -16,6 +18,9 @@ services:
       - key: CORS_ORIGINS
         description: Comma-separated list of allowed frontend origins (required)
         required: true
+      - key: CUSTOMER_ENTRY_BASE_URL
+        description: Deployed frontend URL used in printed table QR codes
+        required: false
       - key: PAYMENT_MODE
         value: development
       - key: PAYMENT_PROVIDER

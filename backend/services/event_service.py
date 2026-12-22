@@ -45,9 +45,17 @@ from sqlalchemy.orm import Session
 
 from models import RestaurantEvent
 
-# TIMESTAMPDIFF's unit is a bare keyword, not a bind parameter, so it has
-# to be injected as a literal rather than as a bound value.
+# TIMESTAMPDIFF's unit is a bare keyword on MySQL/MariaDB, not a bind
+# parameter, so it has to be injected as a literal rather than a bound value.
 _MINUTE = literal_column("MINUTE")
+
+
+def _minutes_between(db: Session, earlier_col, later_col):
+    """Elapsed minutes between two timestamps, portable across Postgres and MySQL."""
+    dialect_name = db.get_bind().dialect.name
+    if dialect_name == "postgresql":
+        return func.extract("epoch", later_col - earlier_col) / 60.0
+    return func.timestampdiff(_MINUTE, earlier_col, later_col)
 
 
 # Event names, kept as constants so a typo becomes an import error rather
@@ -333,9 +341,7 @@ def record_payment_status(
 # =========================================================
 
 def _window(start: date, end: date):
-    return func.date(RestaurantEvent.created_at).between(
-        start.isoformat(), end.isoformat()
-    )
+    return func.date(RestaurantEvent.created_at).between(start, end)
 
 
 def count_by_type(db: Session, start: date, end: date,
@@ -407,15 +413,13 @@ def average_transition_minutes(db: Session, start: date, end: date,
         .subquery()
     )
 
+    diff_minutes = _minutes_between(db, earlier.c.t_from, later.c.t_to)
+
     rows = (
         db.query(
             func.count(later.c.entity_id),
-            func.avg(
-                func.timestampdiff(_MINUTE, earlier.c.t_from, later.c.t_to)
-            ),
-            func.max(
-                func.timestampdiff(_MINUTE, earlier.c.t_from, later.c.t_to)
-            ),
+            func.avg(diff_minutes),
+            func.max(diff_minutes),
         )
         .select_from(earlier)
         .join(later, later.c.entity_id == earlier.c.entity_id)
@@ -475,7 +479,7 @@ def slow_orders(db: Session, start: date, end: date, threshold_minutes: int,
         .subquery()
     )
 
-    minutes = func.timestampdiff(_MINUTE, placed.c.t_placed, served.c.t_served)
+    minutes = _minutes_between(db, placed.c.t_placed, served.c.t_served)
 
     rows = (
         db.query(

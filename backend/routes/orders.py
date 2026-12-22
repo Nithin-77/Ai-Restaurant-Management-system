@@ -186,42 +186,46 @@ def _legacy_order_groups(db: Session):
     Returns a list of dicts with the same structure as _header_payload,
     representing virtual order headers for historical data.
     """
-    from sqlalchemy import func
+    from collections import defaultdict
+    from datetime import datetime as _dt
 
-    # Group by customer_name and date(created_at)
-    groups = (
-        db.query(
-            Order.customer_name,
-            func.date(Order.created_at).label("order_date"),
-            func.min(Order.created_at).label("placed_at"),
-            func.max(Order.created_at).label("updated_at"),
-            func.count(Order.id).label("item_count"),
-            func.sum(Order.total_price).label("total_amount"),
-            func.group_concat(Order.id).label("order_ids"),
-        )
+    legacy_lines = (
+        db.query(Order)
         .filter(Order.order_id.is_(None))
-        .group_by(Order.customer_name, func.date(Order.created_at))
-        .order_by(func.max(Order.created_at).desc())
+        .order_by(Order.id.asc())
         .all()
     )
 
+    # Group by (customer_name, order_date) in Python so this works identically
+    # on PostgreSQL (Supabase), MySQL, and SQLite without GROUP_CONCAT.
+    grouped = defaultdict(list)
+    for line in legacy_lines:
+        order_date = line.created_at.date() if line.created_at else None
+        grouped[(line.customer_name, order_date)].append(line)
+
+    sorted_groups = sorted(
+        grouped.items(),
+        key=lambda item: max(
+            (l.created_at for l in item[1] if l.created_at),
+            default=_dt.min,
+        ),
+        reverse=True,
+    )
+
     result = []
-    for idx, group in enumerate(groups):
-        # Fetch the individual order lines for this group
-        order_ids = [int(x) for x in group.order_ids.split(",")] if group.order_ids else []
-        lines = (
-            db.query(Order)
-            .filter(Order.id.in_(order_ids))
-            .order_by(Order.id.asc())
-            .all()
-        ) if order_ids else []
+    for idx, ((customer_name, order_date), lines) in enumerate(sorted_groups):
+        timestamps = [l.created_at for l in lines if l.created_at]
+        placed_at = min(timestamps) if timestamps else None
+        updated_at = max(timestamps) if timestamps else None
+        total_amount = sum(float(l.total_price or 0) for l in lines)
+        item_count = len(lines)
 
         # Determine order_type from the first line (most common)
         order_type = lines[0].order_type if lines else "dine-in"
         table_number = lines[0].table_number if lines else None
 
         # Create a virtual reference for legacy orders
-        date_str = group.order_date.strftime("%y%m%d") if group.order_date else "legacy"
+        date_str = order_date.strftime("%y%m%d") if order_date else "legacy"
         reference = f"LEGACY-{date_str}-{idx + 1:04d}"
 
         # Legacy orders use old statuses like "Completed" - map to new lifecycle
@@ -245,26 +249,26 @@ def _legacy_order_groups(db: Session):
             "id": -(idx + 1),  # Negative IDs for virtual legacy headers
             "order_id": -(idx + 1),
             "reference": reference,
-            "customer_name": group.customer_name,
+            "customer_name": customer_name,
             "customer_email": None,
             "order_type": order_type,
             "table_id": None,
             "table_number": table_number,
             "delivery_address": lines[0].delivery_address if lines else None,
             "notes": lines[0].notes if lines else None,
-            "subtotal": round(float(group.total_amount or 0), 2),
+            "subtotal": round(total_amount, 2),
             "tax_amount": 0.0,
             "service_charge_amount": 0.0,
             "discount_amount": 0.0,
-            "total_amount": round(float(group.total_amount or 0), 2),
+            "total_amount": round(total_amount, 2),
             "currency": "INR",
             "status": lifecycle_status,
             "payment_status": "unpaid",  # Unknown for legacy orders
             "valid_next_statuses": [],  # Legacy orders are terminal
-            "placed_at": group.placed_at.isoformat() if group.placed_at else None,
-            "updated_at": group.updated_at.isoformat() if group.updated_at else None,
+            "placed_at": placed_at.isoformat() if placed_at else None,
+            "updated_at": updated_at.isoformat() if updated_at else None,
             "items": [_line_payload(line) for line in lines],
-            "item_count": group.item_count or 0,
+            "item_count": item_count,
             "is_legacy": True,
         })
 

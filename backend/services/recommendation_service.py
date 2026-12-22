@@ -134,7 +134,7 @@ def today_popularity(db: Session) -> dict:
             Order.menu_item,
             func.coalesce(func.sum(Order.quantity), 0),
         )
-        .filter(func.date(Order.created_at) == today.isoformat())
+        .filter(func.date(Order.created_at) == today)
         .group_by(Order.menu_item)
         .all()
     )

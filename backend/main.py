@@ -74,8 +74,8 @@ print(
 
 MENU_IMAGE_DIR.mkdir(parents=True, exist_ok=True)
 
-from routes.auth import create_default_users
-create_default_users(db=SessionLocal())
+with SessionLocal() as _startup_db:
+    create_default_users(db=_startup_db)
 
 app = FastAPI(
     title="AI Restaurant Management System",
@@ -84,19 +84,22 @@ app = FastAPI(
 )
 
 # Dish images uploaded from the admin menu management page.
-app.mount(
-    "/static",
-    StaticFiles(directory=str(MENU_IMAGE_DIR.parent)),
-    name="static",
-)
+if MENU_IMAGE_DIR.parent.is_dir():
+    app.mount(
+        "/static",
+        StaticFiles(directory=str(MENU_IMAGE_DIR.parent)),
+        name="static",
+    )
 
-# Pre-installed menu food photographs served from frontend public dir.
+# Pre-installed menu food photographs served from frontend public dir (when present).
 FRONTEND_PUBLIC_DIR = Path(__file__).resolve().parent.parent / "frontend" / "public"
-app.mount(
-    "/images",
-    StaticFiles(directory=str(FRONTEND_PUBLIC_DIR / "images")),
-    name="menu-images",
-)
+FRONTEND_IMAGES_DIR = FRONTEND_PUBLIC_DIR / "images"
+if FRONTEND_IMAGES_DIR.is_dir():
+    app.mount(
+        "/images",
+        StaticFiles(directory=str(FRONTEND_IMAGES_DIR)),
+        name="menu-images",
+    )
 
 ALLOWED_ORIGINS = [
     origin.strip()
