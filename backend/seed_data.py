@@ -12,10 +12,11 @@ from datetime import datetime, timedelta
 
 from database import SessionLocal, engine, Base
 from models import (
-    Menu, Order, Customer, Inventory, Review, Supplier,
-    Staff, Waste, Reservation,
+    Menu, Order, Customer, Inventory, Review,
+    Waste, Reservation, Supplier, Staff, RestaurantTable,
 )
 from ml.sentiment import analyze_sentiment
+from demo_seed import seed_demo_operations
 
 random.seed(42)
 
@@ -422,39 +423,17 @@ def seed():
         db.commit()
         print(f"Inserted {count} waste records")
 
-    # ---------- Suppliers & staff ----------
-    if db.query(Supplier).count() == 0:
-        for name, category in [
-            ("Sri Vegetables", "Vegetable"),
-            ("Anand Meat Supply", "Meat"),
-            ("Krishna Dairy", "Dairy"),
-        ]:
-            db.add(Supplier(
-                name=name,
-                contact_person="Manager",
-                phone="9876543210",
-                email=f"{name.split()[0].lower()}@supply.com",
-                category=category,
-                address="Chennai",
-            ))
-        db.commit()
-        print("Inserted suppliers")
-
-    if db.query(Staff).count() == 0:
-        for name, role, shift, salary in [
-            ("Ramesh", "Head Chef", "Morning", 35000),
-            ("Suresh", "Chef", "Evening", 25000),
-            ("Lakshmi", "Waiter", "Morning", 15000),
-            ("Vijay", "Cashier", "Evening", 18000),
-        ]:
-            db.add(Staff(
-                name=name, role=role, phone="9000000000",
-                email=f"{name.lower()}@restaurant.com",
-                shift=shift, salary=salary, active=True,
-                joined_on=datetime.utcnow().date(),
-            ))
-        db.commit()
-        print("Inserted staff")
+    # ---------- Suppliers, staff & restaurant tables ----------
+    supplier_count = db.query(Supplier).count()
+    staff_count = db.query(Staff).count()
+    table_count = db.query(RestaurantTable).count()
+    seed_demo_operations(db)
+    if supplier_count == 0:
+        print("Inserted demo suppliers")
+    if staff_count == 0:
+        print("Inserted demo staff")
+    if table_count == 0:
+        print("Inserted demo restaurant tables")
 
     db.close()
     print("\nSeeding complete. Start the server with: uvicorn main:app --reload")

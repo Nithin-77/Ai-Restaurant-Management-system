@@ -23,27 +23,10 @@ sys.path.insert(
 
 from database import SessionLocal  # noqa: E402
 from models import RestaurantTable  # noqa: E402
+from demo_seed import DEFAULT_TABLE_LAYOUT as DEFAULT_LAYOUT  # noqa: E402
 from services.table_service import (  # noqa: E402
     assign_token_if_missing,
 )
-
-
-# table_number, table_name, capacity, section
-DEFAULT_LAYOUT = [
-    (1, "Table 1", 4, "Dining Room"),
-    (2, "Table 2", 4, "Dining Room"),
-    (3, "Table 3", 4, "Dining Room"),
-    (4, "Table 4", 6, "Dining Room"),
-    (5, "Table 5", 6, "Dining Room"),
-    (6, "Table 6", 2, "Dining Room"),
-    (7, "Table 7", 2, "Dining Room"),
-    (8, "Table 8", 2, "Dining Room"),
-    (9, "Table 9", 4, "Dining Room"),
-    (10, "Table 10", 4, "Terrace"),
-    (11, "Table 11", 6, "Terrace"),
-    (12, "Table 12", 8, "Private Room"),
-]
-
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

@@ -12,6 +12,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 
 from database import engine, Base, SessionLocal
+from demo_seed import seed_demo_operations
 from middleware.auth import require_admin, get_current_user
 
 from routes.auth import router as auth_router, create_default_users
@@ -76,6 +77,7 @@ MENU_IMAGE_DIR.mkdir(parents=True, exist_ok=True)
 
 with SessionLocal() as _startup_db:
     create_default_users(db=_startup_db)
+    seed_demo_operations(_startup_db)
 
 app = FastAPI(
     title="AI Restaurant Management System",
