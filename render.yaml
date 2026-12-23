@@ -15,7 +15,7 @@ services:
       - key: ENVIRONMENT
         value: production
       - key: CORS_ORIGINS
-        sync: false
+        value: https://ai-restaurant-management-system-chi.vercel.app
       - key: CUSTOMER_ENTRY_BASE_URL
         sync: false
       - key: PAYMENT_MODE

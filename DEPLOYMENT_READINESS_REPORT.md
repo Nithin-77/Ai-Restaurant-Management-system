@@ -10,10 +10,10 @@ frontend-specific `frontend/vercel.json`.
    Render reads `render.yaml` from the repository root.
 2. Provide these prompted values:
    - `DATABASE_URL`: the connection URI for a reachable PostgreSQL database.
-   - `CORS_ORIGINS`: the Vercel frontend origin, for example
-     `https://your-project.vercel.app` (no trailing slash). Multiple origins
-     can be comma-separated.
    - `CUSTOMER_ENTRY_BASE_URL`: the same frontend URL, used for table QR links.
+   `CORS_ORIGINS` is set in the Blueprint to the Vercel origin shown in the
+   deployment screenshot. If your Vercel URL differs, set it to the exact
+   origin (no trailing slash); multiple origins can be comma-separated.
 3. Keep the generated `SECRET_KEY`, `DB_SSL_MODE=require`, and the demo
    payment settings supplied by the Blueprint.
 4. Deploy and wait for the service health check at `/health` to pass. The
@@ -56,8 +56,8 @@ combined Vercel/serverless setup.
   restart or redeploy; persistent upload storage is needed if those uploads
   must survive.
 - Vercel and Render service URLs are assigned by the platforms. Use the actual
-  deployed URLs in `VITE_API_URL`, `CORS_ORIGINS`, and
-  `CUSTOMER_ENTRY_BASE_URL`.
+  deployed URLs in `VITE_API_URL` and `CUSTOMER_ENTRY_BASE_URL`; make sure
+  `CORS_ORIGINS` exactly matches the Vercel origin.
 
 ## Local validation
 
